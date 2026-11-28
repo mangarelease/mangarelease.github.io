@@ -102,6 +102,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Nov 10|[The Marshal King](https://www.viz.com/manga-books/manga/marshal-king-volume-2-0/product/9086/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
 |Nov 10|[The Oblivious Girl and the Maidenly Man](https://sevenseasentertainment.com/books/the-oblivious-girl-and-the-maidenly-man-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|📖|
 |Nov 10|[The Yum Cat, Nmeneko](https://www.penguinrandomhouse.com/books/834146/the-yum-cat-nmeneko-by-shirimoto/9781647296209 "Kodansha")|1|Kodansha|📖|
+|Nov 10|[Villainess Level 99](https://www.onepeacebooks.com/jt/Akurei.html#:~:text=Villainess%20Level%2099%20Volume%205 "One Peace Books")|5|One Peace Books|📖|
 |Nov 10|[Wandance](https://www.penguinrandomhouse.com/books/824193/wandance-14-by-coffee/9798888779040 "Kodansha")|14|Kodansha|📖|
 |Nov 10|[Wild Paws](https://www.penguinrandomhouse.com/books/825917/wild-paws-volume-1-the-fox-farm-by-victor-nordahl/9781427886934 "TOKYOPOP")|1|TOKYOPOP|🖥️📖|
 |Nov 10|[Wolfhound](https://sevenseasentertainment.com/books/wolfhound/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|📖|
