@@ -110,6 +110,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Nov 24|[Tougen Anki: Legend of the Cursed Blood](https://yenpress.com/titles/9798855400014-tougen-anki-legend-of-the-cursed-blood-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
 |Nov 24|[Tsubaki-chou Lonely Planet](https://yenpress.com/titles/9781975346447-tsubaki-chou-lonely-planet-vol-13 "Yen Press")|13|Yen Press|🖥️📖|
 |Nov 24|[Witch and Hound](https://yenpress.com/titles/9798855434927-witch-and-hound-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|Nov 24|[WITCH WATCH](https://www.viz.com/manga-books/manga/witch-watch-volume-20-0/product/9202/digital "VIZ Media")|20|VIZ Media|🖥️<span class="hidden">📖</span>|
 
 ### December
 
