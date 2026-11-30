@@ -120,6 +120,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Nov 17|[Father, I Don't Want This Marriage](https://www.penguinrandomhouse.com/books/751249/father-i-dont-want-this-marriage-volume-8-by-original-story-by-hong-heesu-art-by-roal-adapted-by-yuri-and-myrrha/9780593872420 "Inklore")|8|Inklore|🖥️📖|
 |Nov 17|[Heroes](https://www.viz.com/manga-books/manga/heroes/product/9055/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
 |Nov 17|[Hunter x Hunter (3-in-1 Edition)](https://www.viz.com/manga-books/manga/hunter-x-hunter-3-in-1-edition-volume-8-0/product/9062/paperback "VIZ Media")|8|VIZ Media|📖|
+|Nov 17|[I Hear the Sunspot: Four Seasons](https://www.onepeacebooks.com/jt/Sunspot.html#:~:text=I%20Hear%20the%20Sunspot%3A%20Four%20Seasons%20Volume%204 "One Peace Books")|4|One Peace Books|📖|
 |Nov 17|[I Think I Turned My Childhood Friend Into a Girl](https://sevenseasentertainment.com/books/i-think-i-turned-my-childhood-friend-into-a-girl-vol-11/ "Seven Seas Entertainment")|11|Seven Seas Entertainment|📖|
 |Nov 17|[Kaijin Fugeki: Kindled Spirits](https://www.penguinrandomhouse.com/books/834137/kaijin-fugeki-kindled-spirits-6-by-ohgreat/9781647296421 "Kodansha")|6|Kodansha|📖|
 |Nov 17|[Kingdom](https://www.viz.com/manga-books/manga/kingdom-volume-13-0/product/9067/paperback "VIZ Media")|13|VIZ Media|🖥️📖|
@@ -1335,6 +1336,14 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Aug 24|[Spacewalking With You](https://www.penguinrandomhouse.com/books/859684/spacewalking-with-you-6-by-inuhiko-doronoda/9798900742878 "Kodansha")|6|Kodansha|📖|
 |Aug 24|[Stella Must Die](https://www.penguinrandomhouse.com/books/845102/stella-must-die-5-by-yasunori-mitsunaga/9798900741246 "Kodansha")|5|Kodansha|📖|
 |Aug 24|[The Fragrant Flower Blooms With Dignity](https://www.penguinrandomhouse.com/books/826301/the-fragrant-flower-blooms-with-dignity-20-by-saka-mikami/9798888779149 "Kodansha")|20|Kodansha|📖|
+|Aug 31|[DEAD ROCK](https://www.penguinrandomhouse.com/books/866940/dead-rock-8-by-hiro-mashima/9798900744827 "Kodansha")|8|Kodansha|📖|
+|Aug 31|[Go! Go! Loser Ranger!](https://www.penguinrandomhouse.com/books/859715/go-go-loser-ranger-22-by-negi-haruba/9798900742625 "Kodansha")|22|Kodansha|📖|
+|Aug 31|[Hajime no Ippo: Fighting Spirit! Omnibus](https://www.penguinrandomhouse.com/books/859701/hajime-no-ippo-fighting-spirit-omnibus-1-vol-1-3-by-joji-morikawa/9798900742342 "Kodansha")|1|Kodansha|📖|
+|Aug 31|[Her Tale of Shim Chong](https://www.penguinrandomhouse.com/books/803474/her-tale-of-shim-chong-volume-2-by-story-by-seri-art-by-biwan/9798217093793 "Inklore")|2|Inklore|🖥️📖|
+|Aug 31|[Pass the Monster Meat, Milady!](https://www.penguinrandomhouse.com/books/866820/pass-the-monster-meat-milady-13-by-manga-by-chika-mizube-story-by-kanata-hoshi-character-designs-by-peperon/9798900744995 "Kodansha")|13|Kodansha|📖|
+|Aug 31|[Superfish, vol. 1](https://www.penguinrandomhouse.com/books/853747/superfish-vol-1-by-peglo/9781834111117 "WEBTOON Unscrolled")|1|WEBTOON Unscrolled|📖|
+|Aug 31|[Thunder 3](https://www.penguinrandomhouse.com/books/815178/thunder-3-volume-9-by-yuki-ikeda/9781647295981 "Kodansha")|9|Kodansha|📖|
+|Aug 31|[Your Throne, vol. 4](https://www.penguinrandomhouse.com/books/853749/your-throne-vol-4-by-sam/9781834111131 "WEBTOON Unscrolled")|4|WEBTOON Unscrolled|📖|
 
 ### October
 

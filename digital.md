@@ -606,6 +606,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Aug 17|[My Love Story with Yamada-kun at Lv999](https://www.penguinrandomhouse.com/books/807002/my-love-story-with-yamada-kun-at-lv999-volume-10-by-mashiro/9798217095056 "Inklore")|10|Inklore|🖥️📖|
 |Aug 24|[Delusion](https://www.penguinrandomhouse.com/books/799612/delusion-volume-3-by-hongjacga/9798217092963 "Inklore")|3|Inklore|🖥️📖|
 |Aug 24|[Disney The Haunted Mansion](https://www.penguinrandomhouse.com/books/833208/disney-the-haunted-mansion-by-sammie-crowley/9781427888358 "TOKYOPOP")|3|TOKYOPOP|🖥️📖|
+|Aug 31|[Her Tale of Shim Chong](https://www.penguinrandomhouse.com/books/803474/her-tale-of-shim-chong-volume-2-by-story-by-seri-art-by-biwan/9798217093793 "Inklore")|2|Inklore|🖥️📖|
 
 ### October
 
