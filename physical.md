@@ -434,7 +434,6 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Dec 29|[Loving Moon Dog](https://sevenseasentertainment.com/books/loving-moon-dog-vol-7/ "Seven Seas Entertainment")|7|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 29|[No God in Eden](https://sevenseasentertainment.com/books/no-god-in-eden-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 29|[Pandora in the Crimson Shell: Ghost Urn](https://sevenseasentertainment.com/books/pandora-in-the-crimson-shell-ghost-urn-vol-23/ "Seven Seas Entertainment")|23|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
-|Dec 29|[Rent-A-Girlfriend](https://www.penguinrandomhouse.com/books/808562/rent-a-girlfriend-40-by-reiji-miyajima/9798888776827 "Kodansha")|40|Kodansha|<span class="hidden">🖥️</span>📖|
 |Dec 29|[The Great Cleric](https://www.penguinrandomhouse.com/books/787945/the-great-cleric-14-by-original-story-by-broccoli-lion-art-by-hiiro-akikaze-character-design-by-sime/9798888775448 "Kodansha")|14|Kodansha|<span class="hidden">🖥️</span>📖|
 |Dec 29|[The Seven Deadly Sins: Four Knights of the Apocalypse](https://www.penguinrandomhouse.com/books/830949/the-seven-deadly-sins-four-knights-of-the-apocalypse-24-by-nakaba-suzuki/9798888779736 "Kodansha")|24|Kodansha|<span class="hidden">🖥️</span>📖|
 |Dec 29|[Wonder Boy](https://yenpress.com/titles/9798855422399-wonder-boy-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
@@ -543,6 +542,7 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 19|[Reborn as an Aristocratic Scoundrel, I Broke the Game and Mastered Magic Beyond Limits!](https://sevenseasentertainment.com/books/reborn-as-an-aristocratic-scoundrel-i-broke-the-game-and-mastered-magic-beyond-limits-manga-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Record of Chrono's War: Apparently I'm Only the Strongest in Bed](https://sevenseasentertainment.com/books/record-of-chronos-war-apparently-im-only-the-strongest-in-bed-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Jan 19|[Record of Ragnarok](https://www.viz.com/manga-books/manga/record-of-ragnarok-volume-21-0/product/9151/paperback "VIZ Media")|21|VIZ Media|🖥️📖|
+|Jan 19|[Rent-A-Girlfriend](https://www.penguinrandomhouse.com/books/808562/rent-a-girlfriend-40-by-reiji-miyajima/9798888776827 "Kodansha")|40|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Reunion](https://yenpress.com/titles/9798400905674-reunion-vol-2 "Ize Press")|2|Ize Press|🖥️📖|
 |Jan 19|[Solo Leveling: Ragnarok](https://yenpress.com/titles/9798400904813-solo-leveling-ragnarok-vol-3-comic "Ize Press")|3|Ize Press|🖥️📖|
 |Jan 19|[Taika's Reason](https://www.viz.com/manga-books/manga/taika-s-reason-volume-4-0/product/9155/paperback "VIZ Media")|4|VIZ Media|🖥️📖|
