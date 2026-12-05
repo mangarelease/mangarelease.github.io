@@ -510,7 +510,6 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Jan 12|[Blue Lock](https://www.penguinrandomhouse.com/books/845144/blue-lock-38-by-story-by-muneyuki-kaneshiro-art-by-yusuke-nomura/9798900740973 "Kodansha")|38|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 12|[Case Closed](https://www.viz.com/manga-books/manga/case-closed-volume-101-0/product/9133/paperback "VIZ Media")|101|VIZ Media|🖥️📖|
 |Jan 12|[Chronicles of an Aristocrat Reborn in Another World](https://sevenseasentertainment.com/books/chronicles-of-an-aristocrat-reborn-in-another-world-manga-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
-|Jan 12|[Darwin's Game (3-in-1 Edition) (Vol.1, 2, 3)](https://www.penguinrandomhouse.com/books/834031/darwins-game-3-in-1-edition-vol1-2-3-vol1-by-written-by-flipflops/9781806182930 "Titan Comics")|1|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jan 12|[Disney Poor Unfortunate Soul: A Villains Manga](https://www.penguinrandomhouse.com/books/825202/disney-poor-unfortunate-soul-a-villains-manga-by-barbara-perez-marquez/9781427881366 "TOKYOPOP")|1|TOKYOPOP|🖥️📖|
 |Jan 12|[Disney Poor Unfortunate Soul: A Villains Manga](https://www.penguinrandomhouse.com/books/825202/disney-poor-unfortunate-soul-a-villains-manga-by-barbara-perez-marquez/9781427893208 "TOKYOPOP")|1.1|TOKYOPOP|🖥️<span class="hidden">📖</span>|
 |Jan 12|[Disney Poor Unfortunate Soul: A Villains Manga](https://www.penguinrandomhouse.com/books/825202/disney-poor-unfortunate-soul-a-villains-manga-by-barbara-perez-marquez/9781427893215 "TOKYOPOP")|1.2|TOKYOPOP|🖥️<span class="hidden">📖</span>|
@@ -669,6 +668,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Feb 02|[Blue Box](https://www.viz.com/manga-books/manga/blue-box-volume-23-0/product/9172/paperback "VIZ Media")|23|VIZ Media|🖥️📖|
 |Feb 02|[Chainsaw Man](https://www.viz.com/manga-books/manga/chainsaw-man-volume-23-0/product/9173/paperback "VIZ Media")|23|VIZ Media|🖥️📖|
 |Feb 02|[Colette Decides to Die](https://www.viz.com/manga-books/manga/colette-decides-to-die-volume-10-0/product/9171/paperback "VIZ Media")|10|VIZ Media|🖥️📖|
+|Feb 02|[Darwin's Game (3-in-1 Edition) (Vol.1, 2, 3)](https://www.penguinrandomhouse.com/books/834031/darwins-game-3-in-1-edition-vol1-2-3-vol1-by-written-by-flipflops/9781806182930 "Titan Comics")|1|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Feb 02|[Daydream Darling](https://www.viz.com/manga-books/manga/daydream-darling-volume-3-0/product/9177/paperback "VIZ Media")|3|VIZ Media|🖥️📖|
 |Feb 02|[Draw This, Then Die!](https://sevenseasentertainment.com/books/draw-this-then-die-vol-3/ "Seven Seas Entertainment")|3|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Feb 02|[Free Life Fantasy Online: Immortal Princess](https://sevenseasentertainment.com/books/free-life-fantasy-online-immortal-princess-manga-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
@@ -895,7 +895,6 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Mar 09|[Suicide Island](https://www.darkhorse.com/books/3016-760/suicide-island-volume-2-tpb/ "Dark Horse")|2|Dark Horse|<span class="hidden">🖥️</span>📖|
 |Mar 09|[The 100 Girlfriends Who Really, Really, Really, Really, Really Love You](https://sevenseasentertainment.com/books/the-100-girlfriends-who-really-really-really-really-really-love-you-vol-21/ "Seven Seas Entertainment")|21|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Mar 09|[The Apothecary and the Wounded Elf](https://sevenseasentertainment.com/books/the-apothecary-and-the-wounded-elf-manga-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
-|Mar 09|[The Devil's in the Lunch Deals](https://www.penguinrandomhouse.com/books/852486/the-devils-in-the-lunch-deals-volume-2-by-ishiko/9781427890337 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
 |Mar 16|[A Love Too Captivating](https://www.penguinrandomhouse.com/books/840455/a-love-too-captivating-2-by-mia-sorahana/9781647296353 "Kodansha")|2|Kodansha|<span class="hidden">🖥️</span>📖|
 |Mar 16|[Break Blade](https://www.penguinrandomhouse.com/books/838963/break-blade-vol2-by-written-by-yunosuke-yoshinaga/9781806182978 "Titan Comics")|2|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Mar 16|[Cells at Work! Picture Book](https://www.penguinrandomhouse.com/books/824162/cells-at-work-picture-book-3-im-not-scared-of-shots-by-story-and-art-by-kumi-makimura-based-on-cells-at-work-by-akane-shimizu/9798888778425 "Kodansha")|3|Kodansha|<span class="hidden">🖥️</span>📖|
@@ -1347,6 +1346,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Jul 20|[I Remember the Color of the Wind](https://www.penguinrandomhouse.com/books/859699/i-remember-the-color-of-the-wind-1-by-kazari/9798900741659 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jul 20|[I Want to Love You Till Your Dying Day](https://www.penguinrandomhouse.com/books/859671/i-want-to-love-you-till-your-dying-day-9-by-nachi-aono/9798900742748 "Kodansha")|9|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jul 20|[Secret Witchy Friends, Book 1](https://www.penguinrandomhouse.com/books/837120/secret-witchy-friends-book-1-by-ema-miyashita/9781427889591 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
+|Jul 20|[The Devil's in the Lunch Deals](https://www.penguinrandomhouse.com/books/852486/the-devils-in-the-lunch-deals-volume-2-by-ishiko/9781427890337 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
 |Jul 20|[The Five Star Stories](https://www.penguinrandomhouse.com/books/859464/the-five-star-stories-vol3-by-written-by-mamoru-nagano/9781787748910 "Titan Comics")|3|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jul 27|[A Condition Called Love](https://www.penguinrandomhouse.com/books/859698/a-condition-called-love-19-by-megumi-morino/9798900741598 "Kodansha")|19|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jul 27|[Bless](https://www.penguinrandomhouse.com/books/866944/bless-9-by-yukino-sonoyama/9798900744780 "Kodansha")|9|Kodansha|<span class="hidden">🖥️</span>📖|
