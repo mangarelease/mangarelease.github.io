@@ -352,8 +352,8 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Feb 02|[Welcome to Demon School! Iruma-kun](https://www.penguinrandomhouse.com/books/840437/welcome-to-demon-school-iruma-kun-24-by-osamu-nishi/9781647294250 "Kodansha")|24|Kodansha|🖥️📖|
 |Feb 09|[Akira Failing in Love](https://www.viz.com/manga-books/manga/akira-failing-in-love-volume-6-0/product/9169/paperback "VIZ Media")|6|VIZ Media|🖥️📖|
 |Feb 09|[Building a Monster Girl Harem with Forbidden Science](https://sevenseasentertainment.com/books/building-a-monster-girl-harem-with-forbidden-science-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
-|Feb 09|[Detective Conan (3-in-1 Edition)](https://www.viz.com/manga-books/manga/detective-conan-3-in-1-edition-volume-1-0/product/9201/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
 |Feb 09|[Dandadan](https://www.viz.com/manga-books/manga/dandadan-volume-23-0/product/9175/paperback "VIZ Media")|23|VIZ Media|🖥️📖|
+|Feb 09|[Detective Conan (3-in-1 Edition)](https://www.viz.com/manga-books/manga/detective-conan-3-in-1-edition-volume-1-0/product/9201/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
 |Feb 09|[DRAGON CIRCUS](https://www.penguinrandomhouse.com/books/840411/dragon-circus-2-by-eiichi-shimizu/9781647296568 "Kodansha")|2|Kodansha|🖥️📖|
 |Feb 09|[Girl Crush](https://www.viz.com/manga-books/manga/girl-crush-volume-9-0/product/9181/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
 |Feb 09|[Honkai Impact 3rd: Second Eruption](https://www.penguinrandomhouse.com/books/833300/honkai-impact-3rd-second-eruption-volume-5-by-mihoyo-comics/9781427888501 "TOKYOPOP")|5|TOKYOPOP|🖥️📖|
@@ -427,23 +427,52 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |Mar 02|[As Fish to Water: Where the Forest Meets the Sea](https://sevenseasentertainment.com/books/as-fish-to-water-where-the-forest-meets-the-sea-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Mar 02|[A Star Brighter than the Sun](https://www.viz.com/manga-books/manga/star-brighter-than-the-sun-volume-9-0/product/9203/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
+|Mar 02|[Boruto: Two Blue Vortex](https://www.viz.com/manga-books/manga/boruto-two-blue-vortex-volume-7-0/product/9205/paperback "VIZ Media")|7|VIZ Media|🖥️📖|
+|Mar 02|[Hima-Ten!](https://www.viz.com/manga-books/manga/hima-ten-volume-5-0/product/9208/paperback "VIZ Media")|5|VIZ Media|🖥️📖|
+|Mar 02|[I'm No Angel](https://www.viz.com/manga-books/manga/i-m-no-angel-volume-4-0/product/9216/paperback "VIZ Media")|4|VIZ Media|🖥️📖|
 |Mar 02|[I Will Fall in Love with Azami Yako (if it kills me)](https://sevenseasentertainment.com/books/i-will-fall-in-love-with-azami-yako-if-it-kills-me-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Mar 02|[Kill Blue](https://www.viz.com/manga-books/manga/kill-blue-volume-11-0/product/9221/paperback "VIZ Media")|11|VIZ Media|🖥️📖|
 |Mar 02|[King's Maker: Triple Crown](https://www.penguinrandomhouse.com/books/768683/kings-maker-triple-crown-volume-1-by-haga-kang-jiyoung/9780593972410 "Inklore")|1|Inklore|🖥️📖|
+|Mar 02|[No Glass Slippers for Me: Reincarnated Cinderella](https://www.viz.com/manga-books/manga/no-glass-slippers-for-me-reincarnated-cinderella/product/9215/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
+|Mar 02|[Nue's Exorcist](https://www.viz.com/manga-books/manga/nue-s-exorcist-volume-11-0/product/9227/paperback "VIZ Media")|11|VIZ Media|🖥️📖|
+|Mar 02|[One Piece](https://www.viz.com/manga-books/manga/one-piece-volume-114-0/product/9226/paperback "VIZ Media")|114|VIZ Media|🖥️📖|
+|Mar 02|[RuriDragon](https://www.viz.com/manga-books/manga/ruridragon-volume-5-0/product/9233/paperback "VIZ Media")|5|VIZ Media|🖥️📖|
+|Mar 02|[Shiba Inu Rooms](https://www.viz.com/manga-books/manga/shiba-inu-rooms-volume-4-0/product/9229/paperback "VIZ Media")|4|VIZ Media|🖥️📖|
 |Mar 02|[The Horizon Will Soon Shine](https://sevenseasentertainment.com/books/the-horizon-will-soon-shine-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Mar 02|[Ultimate Exorcist Kiyoshi](https://www.viz.com/manga-books/manga/ultimate-exorcist-kiyoshi-volume-6-0/product/9228/paperback "VIZ Media")|6|VIZ Media|🖥️📖|
+|Mar 09|[Akane-banashi](https://www.viz.com/manga-books/manga/akane-banashi-volume-19-0/product/9209/paperback "VIZ Media")|19|VIZ Media|🖥️📖|
+|Mar 09|[Albus Changes the World](https://www.viz.com/manga-books/manga/albus-changes-the-world-volume-3-0/product/9204/paperback "VIZ Media")|3|VIZ Media|🖥️📖|
 |Mar 09|[Beware the Villainess!](https://yenpress.com/titles/9798400905810-beware-the-villainess-vol-10 "Ize Press")|10|Ize Press|🖥️📖|
 |Mar 09|[Dr. Ashura](https://www.penguinrandomhouse.com/books/833312/dr-ashura-volume-1-by-ryou-koshino/9781427888389 "TOKYOPOP")|1|TOKYOPOP|🖥️📖|
 |Mar 09|[Dr. Ashura](https://www.penguinrandomhouse.com/books/833312/dr-ashura-volume-1-by-ryou-koshino/9781427892980 "TOKYOPOP")|1.1|TOKYOPOP|🖥️<span class="hidden">📖</span>|
 |Mar 09|[Dr. Ashura](https://www.penguinrandomhouse.com/books/833312/dr-ashura-volume-1-by-ryou-koshino/9781427892997 "TOKYOPOP")|1.2|TOKYOPOP|🖥️<span class="hidden">📖</span>|
+|Mar 09|[Fly Me to the Moon](https://www.viz.com/manga-books/manga/fly-me-to-the-moon-volume-35-0/product/9211/paperback "VIZ Media")|35|VIZ Media|🖥️📖|
+|Mar 09|[I Want to End This Love Game](https://www.viz.com/manga-books/manga/i-want-to-end-this-love-game-volume-8-0/product/9218/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
 |Mar 09|[My Name is Mienne: Tales of a Blind Kitten](https://sevenseasentertainment.com/books/my-name-is-mienne-tales-of-a-blind-kitten/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Mar 09|[Nordlys: Book Three](https://www.penguinrandomhouse.com/books/746808/nordlys-book-three-by-malin-falch/9780593726976 "Inklore")|1|Inklore|🖥️📖|
 |Mar 09|[Overgeared](https://yenpress.com/titles/9798400905490-overgeared-vol-13 "Ize Press")|13|Ize Press|🖥️📖|
 |Mar 09|[Pendulum: The Beastmen Omegaverse Saga](https://sevenseasentertainment.com/books/pendulum-the-beastmen-omegaverse-saga/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Mar 09|[The Amazing Digital Circus](https://www.viz.com/manga-books/manga/amazing-digital-circus-volume-2-0/product/9235/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
 |Mar 09|[The Apothecary and the Wounded Elf](https://sevenseasentertainment.com/books/the-apothecary-and-the-wounded-elf-manga-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Mar 09|[Tsumiki Ogami's Not-So-Ordinary Life](https://www.viz.com/manga-books/manga/tsumiki-ogami-s-not-so-ordinary-life-volume-9-0/product/9234/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
+|Mar 09|[WITCHRIV](https://www.viz.com/manga-books/manga/witchriv-volume-1-0/product/9214/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
+|Mar 09|[Yakuza vs. Cat](https://www.viz.com/manga-books/manga/yakuza-vs-cat-volume-2-0/product/9230/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
 |Mar 16|[Cherry Blossoms After Winter](https://www.penguinrandomhouse.com/books/770153/cherry-blossoms-after-winter-volume-6-by-bamwoo/9780593973929 "Inklore")|6|Inklore|🖥️📖|
 |Mar 16|[Codename: Anastasia](https://yenpress.com/titles/9798400906558-codename-anastasia-vol-1 "Ize Press")|1|Ize Press|🖥️📖|
+|Mar 16|[Cosmos](https://www.viz.com/manga-books/manga/cosmos-volume-8-0/product/9212/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
+|Mar 16|[Fool Night](https://www.viz.com/manga-books/manga/fool-night-volume-12-0/product/9206/paperback "VIZ Media")|12|VIZ Media|🖥️📖|
+|Mar 16|[Hirayasumi](https://www.viz.com/manga-books/manga/hirayasumi-volume-10-0/product/9213/paperback "VIZ Media")|10|VIZ Media|🖥️📖|
+|Mar 16|[Kaiju No. 8: Relax](https://www.viz.com/manga-books/manga/kaiju-no-8-relax-volume-4-0/product/9225/paperback "VIZ Media")|4|VIZ Media|🖥️📖|
+|Mar 16|[Kingdom](https://www.viz.com/manga-books/manga/kingdom-volume-17-0/product/9224/paperback "VIZ Media")|17|VIZ Media|🖥️📖|
 |Mar 16|[Love So Pure](https://yenpress.com/titles/9798400907043-love-so-pure-vol-2 "Ize Press")|2|Ize Press|🖥️📖|
 |Mar 16|[Marriage of Convenience](https://yenpress.com/titles/9798400905315-marriage-of-convenience-vol-7 "Ize Press")|7|Ize Press|🖥️📖|
+|Mar 16|[Sakamoto Holidays](https://www.viz.com/manga-books/manga/sakamoto-holidays-volume-3-0/product/9236/paperback "VIZ Media")|3|VIZ Media|🖥️📖|
+|Mar 16|[Spy x Family](https://www.viz.com/manga-books/manga/spy-x-family-volume-17-0/product/9237/paperback "VIZ Media")|17|VIZ Media|🖥️📖|
 |Mar 16|[SSS-Class Revival Hunter](https://yenpress.com/titles/9798400904011-sss-class-revival-hunter-vol-6 "Ize Press")|6|Ize Press|🖥️📖|
+|Mar 16|[Taika's Reason](https://www.viz.com/manga-books/manga/taika-s-reason-volume-5-0/product/9231/paperback "VIZ Media")|5|VIZ Media|🖥️📖|
+|Mar 16|[Takemitsu Zamurai](https://www.viz.com/manga-books/manga/takemitsu-zamurai-volume-1-0/product/9210/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
+|Mar 16|[The Elusive Samurai](https://www.viz.com/manga-books/manga/elusive-samurai-volume-24-0/product/9232/paperback "VIZ Media")|24|VIZ Media|🖥️📖|
 |Mar 23|[After-School Duty](https://yenpress.com/titles/9798855451610-after-school-duty-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Mar 23|[Blade & Bastard](https://yenpress.com/titles/9798855445565-blade-bastard-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Mar 23|[Chef in the Demon King's Castle: Despite All the Scary-Hot Demons, This Is a Great Workplace](https://yenpress.com/titles/9798855430844-chef-in-the-demon-king-s-castle-despite-all-the-scary-hot-demons-this-is-a-great-workplace-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
@@ -461,6 +490,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Mar 23|[I'll Become a Villainess Who Goes Down in History](https://yenpress.com/titles/9798855426144-i-ll-become-a-villainess-who-goes-down-in-history-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
 |Mar 23|[In the Heavenly Prison, the Devil Enchants Me](https://yenpress.com/titles/9798855433760-in-the-heavenly-prison-the-devil-enchants-me-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Mar 23|[I Want You to Expose Me](https://yenpress.com/titles/9798855437614-i-want-you-to-expose-me-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|Mar 23|[JoJo's Bizarre Adventure: Part 7--Steel Ball Run](https://www.viz.com/manga-books/manga/jojo-s-bizarre-adventure-part-7-steel-ball-run-volume-12-0/product/9217/hardcover "VIZ Media")|12|VIZ Media|🖥️📖|
 |Mar 23|[Kindergarten Wars](https://yenpress.com/titles/9798855409185-kindergarten-wars-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
 |Mar 23|[Let's Go Nirvana!](https://yenpress.com/titles/9798855447002-let-s-go-nirvana-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Mar 23|[Level Up with the Gods](https://yenpress.com/titles/9798855446272-level-up-with-the-gods-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
