@@ -28,6 +28,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Nov 03|[Kagurabachi](https://www.viz.com/manga-books/manga/kagurabachi-volume-9-0/product/9066/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
 |Nov 03|[Kindergarten Wars](https://yenpress.com/titles/9798855409161-kindergarten-wars-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
 |Nov 03|[KPop Demon Hunters: The Official Screen Comic Boxed Set](https://www.penguinrandomhouse.com/books/828178/kpop-demon-hunters-the-official-screen-comic-boxed-set-by-netflix/9798217373918 "Inklore")|1|Inklore|🖥️|
+|Nov 03|[Lockdown Life with the Class Beauty](https://www.onepeacebooks.com/jt/LockdownLife.html#:~:text=Lockdown%20Life%20with%20the%20Class%20Beauty%20Volume%201 "One Peace Books")|1|One Peace Books|📖|
 |Nov 03|[Lonely Deaths Lie Thick as Snow](https://www.penguinrandomhouse.com/books/834152/lonely-deaths-lie-thick-as-snow-5-by-hajime-inoryu/9781647296070 "Kodansha")|5|Kodansha|📖|
 |Nov 03|[Luca the Dragon Vet](https://www.penguinrandomhouse.com/books/824203/luca-the-dragon-vet-2-by-yuna-hirasawa/9798888778548 "Kodansha")|2|Kodansha|📖|
 |Nov 03|[Lycoris Recoil Official Comic Anthology: Reload](https://yenpress.com/titles/9798855415025-lycoris-recoil-official-comic-anthology-reload-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
@@ -384,6 +385,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Dec 15|[Super String: Marco Polo's Travel to the Multiverse](https://yenpress.com/titles/9798855411478-super-string-marco-polo-s-travel-to-the-multiverse-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Dec 15|[Takahashi from the Bike Shop](https://yenpress.com/titles/9798855404531-takahashi-from-the-bike-shop-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
 |Dec 15|[Tales of the Hundred Monsters Next Door](https://sevenseasentertainment.com/books/tales-of-the-hundred-monsters-next-door-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|📖|
+|Dec 15|[Tamer:  Trash-Tier to Top-Tier](https://www.onepeacebooks.com/jt/Tamer.html#:~:text=Tamer%3A%20%20Trash-Tier%20to%20Top-Tier%20Volume%203 "One Peace Books")|3|One Peace Books|📖|
 |Dec 15|[The Apothecary Diaries: Maomao's Notes on the Inner Palace](https://www.viz.com/manga-books/manga/apothecary-diaries-maomao-s-notes-on-the-inner-palace-volume-2-0/product/9126/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
 |Dec 15|[The Beginning After the End](https://yenpress.com/titles/9798855413489-the-beginning-after-the-end-vol-12-comic "Yen Press")|12|Yen Press|📖|
 |Dec 15|[The Bubble Love of the Mermaid](https://yenpress.com/titles/9798855439465-the-bubble-love-of-the-mermaid-vol-2-manga "Yen Press")|2|Yen Press|🖥️📖|
@@ -1443,6 +1445,21 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Aug 31|[Superfish, vol. 1](https://www.penguinrandomhouse.com/books/853747/superfish-vol-1-by-peglo/9781834111117 "WEBTOON Unscrolled")|1|WEBTOON Unscrolled|📖|
 |Aug 31|[Thunder 3](https://www.penguinrandomhouse.com/books/815178/thunder-3-volume-9-by-yuki-ikeda/9781647295981 "Kodansha")|9|Kodansha|📖|
 |Aug 31|[Your Throne, vol. 4](https://www.penguinrandomhouse.com/books/853749/your-throne-vol-4-by-sam/9781834111131 "WEBTOON Unscrolled")|4|WEBTOON Unscrolled|📖|
+
+### September
+
+|Date|Series|Volume|Publisher|Type|
+|:---:|---|:---:|---|:---:|
+|Sep 07|[Act Like You Love Me!, vol. 2](https://www.penguinrandomhouse.com/books/862593/act-like-you-love-me-vol-2-by-xuann/9781834111407 "WEBTOON Unscrolled")|2|WEBTOON Unscrolled|📖|
+|Sep 07|[Aria: The Masterpiece](https://www.penguinrandomhouse.com/books/852472/aria-the-masterpiece-volume-8-by-kozue-amano/9781427891464 "TOKYOPOP")|8|TOKYOPOP|🖥️📖|
+|Sep 07|[Fatale Game](https://www.penguinrandomhouse.com/books/845138/fatale-game-2-by-battan/9798900740874 "Kodansha")|2|Kodansha|📖|
+|Sep 07|[Ikoku Nikki](https://www.penguinrandomhouse.com/books/803762/ikoku-nikki-volume-2-by-tomoko-yamashita/9798217094219 "Inklore")|2|Inklore|📖|
+|Sep 07|[Initial D Omnibus](https://www.penguinrandomhouse.com/books/800454/initial-d-omnibus-15-vol-29-30-by-shuichi-shigeno/9798888776070 "Kodansha")|15|Kodansha|📖|
+|Sep 07|[Morgana and Oz, vol. 6](https://www.penguinrandomhouse.com/books/853750/morgana-and-oz-vol-6-by-miyuli/9781834111148 "WEBTOON Unscrolled")|6|WEBTOON Unscrolled|📖|
+|Sep 07|[That Time I Got Reincarnated as a Slime: Trinity in Tempest](https://www.penguinrandomhouse.com/books/863123/that-time-i-got-reincarnated-as-a-slime-trinity-in-tempest-manga-14-by-fuse/9798900743387 "Kodansha")|14|Kodansha|📖|
+|Sep 07|[The Ayakashi Hunter's Tainted Bride](https://www.penguinrandomhouse.com/books/859695/the-ayakashi-hunters-tainted-bride-11-by-midori-yuma/9798900740669 "Kodansha")|11|Kodansha|📖|
+|Sep 07|[The Moon on a Rainy Night](https://www.penguinrandomhouse.com/books/824191/the-moon-on-a-rainy-night-10-by-kuzushiro/9798888779026 "Kodansha")|10|Kodansha|📖|
+|Sep 07|[Trapped on Tape!](https://www.penguinrandomhouse.com/books/860921/trapped-on-tape-2-by-tnsk/9781647297480 "Kodansha")|2|Kodansha|📖|
 
 ### October
 

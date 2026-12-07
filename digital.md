@@ -675,6 +675,12 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Aug 24|[Disney The Haunted Mansion](https://www.penguinrandomhouse.com/books/833208/disney-the-haunted-mansion-by-sammie-crowley/9781427888358 "TOKYOPOP")|3|TOKYOPOP|🖥️📖|
 |Aug 31|[Her Tale of Shim Chong](https://www.penguinrandomhouse.com/books/803474/her-tale-of-shim-chong-volume-2-by-story-by-seri-art-by-biwan/9798217093793 "Inklore")|2|Inklore|🖥️📖|
 
+### September
+
+|Date|Series|Volume|Publisher|Type|
+|:---:|---|:---:|---|:---:|
+|Sep 07|[Aria: The Masterpiece](https://www.penguinrandomhouse.com/books/852472/aria-the-masterpiece-volume-8-by-kozue-amano/9781427891464 "TOKYOPOP")|8|TOKYOPOP|🖥️📖|
+
 ### October
 
 |Date|Series|Volume|Publisher|Type|
