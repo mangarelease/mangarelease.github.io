@@ -503,7 +503,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |May 25|[Bungo Stray Dogs: The Untold Origins of the Detective Agency](https://yenpress.com/titles/9798855439779-bungo-stray-dogs-the-untold-origins-of-the-detective-agency-vol-1-manga "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[Caring for a Corpse](https://yenpress.com/titles/9798855425734-caring-for-a-corpse-vol-1-manga "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[Clear and Cloudy Skies](https://yenpress.com/titles/9798855440607-clear-and-cloudy-skies-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
-|May 25|[Dance in the Déjà Vu of Spring](https://yenpress.com/titles/9798855436549-dance-in-the-deja-vu-of-spring "Yen Press")|1|Yen Press|🖥️📖|
+|May 25|[Dance in the Déjà Vu of Spring](https://yenpress.com/titles/9798855436549-dance-in-the-deja-vu-of-spring-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[Double the Trouble, Twice as Nice](https://yenpress.com/titles/9798855408980-double-the-trouble-twice-as-nice-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |May 25|[Dreams of Nubatama](https://yenpress.com/titles/9798855438772-dreams-of-nubatama "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[ELDEN RING: Become Lord](https://yenpress.com/titles/9798855453133-elden-ring-become-lord-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
