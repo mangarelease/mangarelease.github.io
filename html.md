@@ -161,8 +161,8 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Dec 15|[Monster Musume](https://sevenseasentertainment.com/books/monster-musume-vol-21/ "Seven Seas Entertainment")|21|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 15|[Mushishi Collector's Edition](https://www.penguinrandomhouse.com/books/802028/mushishi-collectors-edition-4-by-yuki-urushibara/9798888776377 "Kodansha")|4|Kodansha|<span class="hidden">🖥️</span>📖|
 |Dec 15|[My Cute Cousin Always Gets Her Way](https://sevenseasentertainment.com/books/my-cute-cousin-always-gets-her-way-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
-|Dec 15|[My Girlfriend Cheated on Me, and Now My Flirty Underclassman Won't Leave Me Alone](https://sevenseasentertainment.com/books/my-girlfriend-cheated-on-me-and-now-my-flirty-underclassman-wont-leave-me-alone-manga-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
-|Dec 15|[My Sketchy Roommate](https://sevenseasentertainment.com/books/my-sketchy-roommate/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Dec 15|[My Girlfriend Cheated on Me, and Now My Flirty Underclassman Won't Leave Me Alone](https://sevenseasentertainment.com/books/my-girlfriend-cheated-on-me-and-now-my-flirty-underclassman-wont-leave-me-alone-manga-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
+|Dec 15|[My Sketchy Roommate](https://sevenseasentertainment.com/books/my-sketchy-roommate/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 15|[Nezumi's First Love](https://www.penguinrandomhouse.com/books/834133/nezumis-first-love-6-by-riku-oseto/9781647296469 "Kodansha")|6|Kodansha|<span class="hidden">🖥️</span>📖|
 |Dec 15|[Non and Akari: The Complete Omnibus](https://yenpress.com/titles/9798855420630-non-and-akari-the-complete-omnibus "Yen Press")|1|Yen Press|🖥️📖|
 |Dec 15|[Not Your Typical Reincarnation Story](https://yenpress.com/titles/9798400904967-not-your-typical-reincarnation-story-vol-1 "Ize Press")|1|Ize Press|<span class="hidden">🖥️</span>📖|
@@ -1258,6 +1258,13 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Sep 07|[The Ayakashi Hunter's Tainted Bride](https://www.penguinrandomhouse.com/books/859695/the-ayakashi-hunters-tainted-bride-11-by-midori-yuma/9798900740669 "Kodansha")|11|Kodansha|<span class="hidden">🖥️</span>📖|
 |Sep 07|[The Moon on a Rainy Night](https://www.penguinrandomhouse.com/books/824191/the-moon-on-a-rainy-night-10-by-kuzushiro/9798888779026 "Kodansha")|10|Kodansha|<span class="hidden">🖥️</span>📖|
 |Sep 07|[Trapped on Tape!](https://www.penguinrandomhouse.com/books/860921/trapped-on-tape-2-by-tnsk/9781647297480 "Kodansha")|2|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 14|[Cells at Work! Picture Book](https://www.penguinrandomhouse.com/books/824164/cells-at-work-picture-book-5-busy-busy-gut-bug-buddies-by-story-and-art-by-kumi-makimura-based-on-cells-at-work-by-akane-shimizu/9798888778449 "Kodansha")|5|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 14|[King's Maker: Triple Crown](https://www.penguinrandomhouse.com/books/768973/kings-maker-triple-crown-volume-2-by-haga-kang-jiyoung/9780593972441 "Inklore")|2|Inklore|🖥️📖|
+|Sep 14|[MARS 30th Anniversary Edition](https://www.penguinrandomhouse.com/books/815045/mars-30th-anniversary-edition-6-by-fuyumi-soryo/9798888777893 "Kodansha")|6|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 14|[Powerless Without You](https://www.penguinrandomhouse.com/books/863139/powerless-without-you-1-by-tama-tamasaki/9798900742311 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 14|[Rainy Day Serenade Omnibus](https://www.penguinrandomhouse.com/books/826318/rainy-day-serenade-omnibus-3-vol-5-6-by-haruka-kawachi/9798888779279 "Kodansha")|3|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 14|[Wandance](https://www.penguinrandomhouse.com/books/866889/wandance-16-by-coffee/9798900744988 "Kodansha")|16|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 14|[Wistoria: Wand and Sword](https://www.penguinrandomhouse.com/books/863121/wistoria-wand-and-sword-16-by-story-by-fujino-omori-manga-by-toshi-aoi/9798900743349 "Kodansha")|16|Kodansha|<span class="hidden">🖥️</span>📖|
 
 ### October
 
