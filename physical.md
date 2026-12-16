@@ -310,12 +310,10 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 12|[Miss Kobayashi's Dragon Maid: Elma's Office Lady Diary](https://sevenseasentertainment.com/books/miss-kobayashis-dragon-maid-elmas-office-lady-diary-vol-11/ "Seven Seas Entertainment")|11|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 12|[Mujina into the Deep](https://www.viz.com/manga-books/manga/mujina-into-the-deep-volume-5-0/product/9125/paperback "VIZ Media")|5|VIZ Media|🖥️📖|
 |Jan 12|[Nana 25th Anniversary Edition](https://www.viz.com/manga-books/manga/nana-25th-anniversary-edition-volume-6-0/product/9068/paperback "VIZ Media")|6|VIZ Media|<span class="hidden">🖥️</span>📖|
-|Jan 12|[Omega Megaera](https://www.penguinrandomhouse.com/books/800464/omega-megaera-7-by-maki-marukido/9798888775974 "Kodansha")|7|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 12|[One Piece (Omnibus Edition)](https://www.viz.com/manga-books/manga/one-piece-omnibus-edition-volume-37-0/product/9146/paperback "VIZ Media")|37|VIZ Media|<span class="hidden">🖥️</span>📖|
 |Jan 12|[Persona 5](https://www.viz.com/manga-books/manga/persona-5-volume-16-0/product/9149/paperback "VIZ Media")|16|VIZ Media|🖥️📖|
 |Jan 12|[Reluctant Space Commander: From Death Wish to Galactic Hero!](https://sevenseasentertainment.com/books/reluctant-space-commander-from-death-wish-to-galactic-hero-manga-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 12|[Senpai is an Otokonoko: My Crossdressing Classmate](https://www.penguinrandomhouse.com/books/777785/senpai-is-an-otokonoko-my-crossdressing-classmate-9-by-pom/9798888774243 "Kodansha")|9|Kodansha|<span class="hidden">🖥️</span>📖|
-|Jan 12|[Sheltering Eaves](https://www.penguinrandomhouse.com/books/830919/sheltering-eaves-6-by-rie-aruga/9798888779910 "Kodansha")|6|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 12|[Strange Pictures](https://www.penguinrandomhouse.com/books/841780/strange-pictures-vol3-by-written-by-uketsu/9781806185061 "Titan Comics")|3|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jan 12|[The Brilliant Healer's New Life in the Shadows](https://yenpress.com/titles/9781718337442-the-brilliant-healer-s-new-life-in-the-shadows-volume-5-manga "J-Novel Club")|5|J-Novel Club|<span class="hidden">🖥️</span>📖|
 |Jan 12|[The Cursed Sword Master's Harem Life: By the Sword, For the Sword](https://sevenseasentertainment.com/books/the-cursed-sword-masters-harem-life-by-the-sword-for-the-sword-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
@@ -328,7 +326,6 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 12|[Yaiba: Samurai Legend](https://www.viz.com/manga-books/manga/yaiba-volume-7-0/product/9157/paperback "VIZ Media")|7|VIZ Media|🖥️📖|
 |Jan 19|[And Then There Were None](https://www.viz.com/manga-books/manga/and-then-there-were-none-volume-2-0/product/9131/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
 |Jan 19|[And They Were Roommates…!](https://sevenseasentertainment.com/books/and-they-were-roommates/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
-|Jan 19|[Aoashi (3-in-1 Edition)](https://www.penguinrandomhouse.com/books/838960/aoashi-3-in-1-edition-volume-3-vol-789-by-written-by-kobayashi-yuugo/9781787748668 "Titan Comics")|3|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Betrothed to My Sister's Ex](https://sevenseasentertainment.com/books/betrothed-to-my-sisters-ex-manga-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Cells at Work! Cat](https://www.penguinrandomhouse.com/books/824222/cells-at-work-cat-3-by-manga-by-meku-kaire-story-by-choco-aozora-based-on-cells-at-work-by-akane-shimizu/9798888778739 "Kodansha")|3|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Choujin X](https://www.viz.com/manga-books/manga/choujin-x-volume-14-0/product/9134/paperback "VIZ Media")|14|VIZ Media|🖥️📖|
@@ -344,6 +341,7 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 19|[Myther](https://www.penguinrandomhouse.com/books/830932/myther-1-by-teki-yatsuda/9798888779361 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Nakamura-san, the Uninvited Gyaru](https://sevenseasentertainment.com/books/nakamura-san-the-uninvited-gyaru-vol-7/ "Seven Seas Entertainment")|7|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Nina the Starry Bride](https://www.penguinrandomhouse.com/books/845095/nina-the-starry-bride-18-by-rikachi/9798900741178 "Kodansha")|18|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jan 19|[Omega Megaera](https://www.penguinrandomhouse.com/books/800464/omega-megaera-7-by-maki-marukido/9798888775974 "Kodansha")|7|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Omniscient Reader's Viewpoint](https://yenpress.com/titles/9798400904448-omniscient-reader-s-viewpoint-vol-13 "Ize Press")|13|Ize Press|<span class="hidden">🖥️</span>📖|
 |Jan 19|[One-Punch Man](https://www.viz.com/manga-books/manga/one-punch-man-volume-35-0/product/9147/paperback "VIZ Media")|35|VIZ Media|🖥️📖|
 |Jan 19|[Outsiders](https://www.penguinrandomhouse.com/books/799948/outsiders-vol3-by-written-by-akira-kanou/9781787745766 "Titan Comics")|3|Titan Comics|<span class="hidden">🖥️</span>📖|
@@ -354,6 +352,7 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 19|[Record of Ragnarok](https://www.viz.com/manga-books/manga/record-of-ragnarok-volume-21-0/product/9151/paperback "VIZ Media")|21|VIZ Media|🖥️📖|
 |Jan 19|[Rent-A-Girlfriend](https://www.penguinrandomhouse.com/books/808562/rent-a-girlfriend-40-by-reiji-miyajima/9798888776827 "Kodansha")|40|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Reunion](https://yenpress.com/titles/9798400905674-reunion-vol-2 "Ize Press")|2|Ize Press|🖥️📖|
+|Jan 19|[Sheltering Eaves](https://www.penguinrandomhouse.com/books/830919/sheltering-eaves-6-by-rie-aruga/9798888779910 "Kodansha")|6|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Solo Leveling: Ragnarok](https://yenpress.com/titles/9798400904813-solo-leveling-ragnarok-vol-3-comic "Ize Press")|3|Ize Press|🖥️📖|
 |Jan 19|[Taika's Reason](https://www.viz.com/manga-books/manga/taika-s-reason-volume-4-0/product/9155/paperback "VIZ Media")|4|VIZ Media|🖥️📖|
 |Jan 19|[The Climber](https://www.viz.com/manga-books/manga/climber-volume-8-0/product/9152/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
@@ -368,7 +367,6 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 19|[Virgin Ventures: The Hilarious Hijinks of Erotic Amateurs](https://sevenseasentertainment.com/books/virgin-ventures-the-hilarious-hijinks-of-erotic-amateurs-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 19|[WIND BREAKER](https://www.penguinrandomhouse.com/books/830907/wind-breaker-24-by-satoru-nii/9798888779842 "Kodansha")|24|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Witching Hour](https://www.viz.com/manga-books/manga/witching-hour-volume-2-0/product/9159/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
-|Jan 19|[xxxHOLiC Rei](https://www.penguinrandomhouse.com/books/830931/xxxholic-rei-5-by-clamp/9781612625874 "Kodansha")|5|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Yona of the Dawn (3-in-1 Edition)](https://www.viz.com/manga-books/manga/yona-of-the-dawn-3-in-1-edition-volume-2-0/product/9160/paperback "VIZ Media")|2|VIZ Media|<span class="hidden">🖥️</span>📖|
 |Jan 26|[A Cave King's Road to Paradise: Climbing to the Top with My Almighty Mining Skills!](https://yenpress.com/titles/9781718335516-a-cave-king-s-road-to-paradise-climbing-to-the-top-with-my-almighty-mining-skills-volume-1-manga "J-Novel Club")|1|J-Novel Club|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Alya Sometimes Hides Her Feelings in Russian](https://yenpress.com/titles/9798855424874-alya-sometimes-hides-her-feelings-in-russian-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
@@ -476,6 +474,7 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Feb 02|[The Marshal King](https://www.viz.com/manga-books/manga/marshal-king-volume-3-0/product/9194/paperback "VIZ Media")|3|VIZ Media|🖥️📖|
 |Feb 02|[The Seaside Where Dragon Boys Dwell](https://www.viz.com/manga-books/manga/seaside-where-dragon-boys-dwell-volume-2-0/product/9199/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
 |Feb 02|[Welcome to Demon School! Iruma-kun](https://www.penguinrandomhouse.com/books/840437/welcome-to-demon-school-iruma-kun-24-by-osamu-nishi/9781647294250 "Kodansha")|24|Kodansha|🖥️📖|
+|Feb 02|[xxxHOLiC Rei](https://www.penguinrandomhouse.com/books/830931/xxxholic-rei-5-by-clamp/9781612625874 "Kodansha")|5|Kodansha|<span class="hidden">🖥️</span>📖|
 |Feb 09|[Aharen-san is Indecipherable (Omnibus)](https://sevenseasentertainment.com/books/aharen-san-is-indecipherable-omnibus-vol-7-8/ "Seven Seas Entertainment")|7-8|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Feb 09|[Akira Failing in Love](https://www.viz.com/manga-books/manga/akira-failing-in-love-volume-6-0/product/9169/paperback "VIZ Media")|6|VIZ Media|🖥️📖|
 |Feb 09|[Babanba Banban Vampire](https://www.darkhorse.com/books/3017-299/babanba-banban-vampire-volume-2-tpb/ "Dark Horse")|2|Dark Horse|<span class="hidden">🖥️</span>📖|
@@ -659,6 +658,7 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Mar 09|[A-DO](https://www.penguinrandomhouse.com/books/817282/a-do-11-by-amano-jaku/9798888778050 "Kodansha")|11|Kodansha|<span class="hidden">🖥️</span>📖|
 |Mar 09|[Akane-banashi](https://www.viz.com/manga-books/manga/akane-banashi-volume-19-0/product/9209/paperback "VIZ Media")|19|VIZ Media|🖥️📖|
 |Mar 09|[Albus Changes the World](https://www.viz.com/manga-books/manga/albus-changes-the-world-volume-3-0/product/9204/paperback "VIZ Media")|3|VIZ Media|🖥️📖|
+|Mar 09|[Aoashi (3-in-1 Edition)](https://www.penguinrandomhouse.com/books/838960/aoashi-3-in-1-edition-volume-3-vol-789-by-written-by-kobayashi-yuugo/9781787748668 "Titan Comics")|3|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Mar 09|[Ascendance of a Bookworm Part 2](https://yenpress.com/titles/9781718372672-ascendance-of-a-bookworm-manga-part-2-volume-11 "J-Novel Club")|11|J-Novel Club|<span class="hidden">🖥️</span>📖|
 |Mar 09|[Beware the Villainess!](https://yenpress.com/titles/9798400905810-beware-the-villainess-vol-10 "Ize Press")|10|Ize Press|🖥️📖|
 |Mar 09|[Blue Summer Haze](https://www.penguinrandomhouse.com/books/830944/blue-summer-haze-3-by-dondon/9798888779675 "Kodansha")|3|Kodansha|<span class="hidden">🖥️</span>📖|

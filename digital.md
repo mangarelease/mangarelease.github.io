@@ -428,6 +428,8 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Apr 06|[Heaven Official's Blessing (The Comic)](https://www.penguinrandomhouse.com/books/784698/heaven-officials-blessing-the-comic-volume-5-by-original-story-by-mo-xiang-tong-xiu-art-by-starember/9780593984482 "Inklore")|5|Inklore|🖥️📖|
 |Apr 06|[What If My Human Didn't Come Home?](https://sevenseasentertainment.com/books/what-if-my-human-didnt-come-home/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-palacios-paulina/9781427889553 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
+|Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-paulina-palacios/9781427893949 "TOKYOPOP")|2.1|TOKYOPOP|🖥️<span class="hidden">📖</span>|
+|Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-paulina-palacios/9781427893956 "TOKYOPOP")|2.2|TOKYOPOP|🖥️<span class="hidden">📖</span>|
 |Apr 13|[Hate Me, but Let Me Stay – Manager and Otoha](https://sevenseasentertainment.com/books/hate-me-but-let-me-stay-manager-and-otoha/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[Destroy All Humans. They Can't Be Regenerated. A Magic: The Gathering Manga V9](https://www.viz.com/manga-books/manga/destroy-all-humankind-they-can-t-be-regenerated-a-magic-the-gathering-manga-volume-9-0/product/9027/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
 |Apr 13|[Under the Oak Tree](https://www.penguinrandomhouse.com/books/826744/under-the-oak-tree-volume-4-the-comic-by-original-story-by-suji-kim-art-by-p-adapted-by-seomal/9798217301829 "Inklore")|4|Inklore|🖥️📖|
@@ -495,6 +497,8 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |May 18|[Solo Leveling](https://yenpress.com/titles/9798400907500-solo-leveling-vol-2-spanish-edition-comic "Ize Press")|2|Ize Press|🖥️📖|
 |May 18|[That Girl I'm Interested in is a Maid from the Abyss](https://sevenseasentertainment.com/books/that-girl-im-interested-in-is-a-maid-from-the-abyss/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |May 18|[Wild Paws](https://www.penguinrandomhouse.com/books/837127/wild-paws-volume-2-the-forest-by-victor-nordahl/9781427889584 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
+|May 18|[Wild Paws](https://www.penguinrandomhouse.com/books/837127/wild-paws-volume-2-the-forest-by-victor-nordahl/9781427893925 "TOKYOPOP")|2.1|TOKYOPOP|🖥️<span class="hidden">📖</span>|
+|May 18|[Wild Paws](https://www.penguinrandomhouse.com/books/837127/wild-paws-volume-2-the-forest-by-victor-nordahl/9781427893932 "TOKYOPOP")|2.2|TOKYOPOP|🖥️<span class="hidden">📖</span>|
 |May 25|[Alone Together in the Nurse's Office](https://yenpress.com/titles/9798855438918-alone-together-in-the-nurse-s-office-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[A Peach Offering for the Imperial Court](https://yenpress.com/titles/9798855440874-a-peach-offering-for-the-imperial-court-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[A Terrified Teacher at Ghoul School!](https://yenpress.com/titles/9798855440225-a-terrified-teacher-at-ghoul-school-vol-19 "Yen Press")|19|Yen Press|🖥️📖|
