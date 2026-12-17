@@ -307,7 +307,6 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Jan 12|[Hayate the Combat Butler](https://www.viz.com/manga-books/manga/hayate-the-combat-butler-volume-50-0/product/9136/paperback "VIZ Media")|50|VIZ Media|🖥️📖|
 |Jan 12|[Heaven Official's Blessing (The Comic)](https://www.penguinrandomhouse.com/books/784697/heaven-officials-blessing-the-comic-volume-4-by-original-story-by-mo-xiang-tong-xiu-art-by-starember/9780593984451 "Inklore")|4|Inklore|🖥️📖|
 |Jan 12|[Hope You're Happy, Lemon](https://sevenseasentertainment.com/books/hope-youre-happy-lemon-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|📖|
-|Jan 12|[How to Deal When Your Intimidating Neighbor is Actually an Omega](https://www.penguinrandomhouse.com/books/830929/how-to-deal-when-your-intimidating-neighbor-is-actually-an-omega-3-by-nikuya-inui/9798900740010 "Kodansha")|3|Kodansha|📖|
 |Jan 12|[Killer Shark in Another World](https://sevenseasentertainment.com/books/killer-shark-in-another-world-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|📖|
 |Jan 12|[Living with My Old Cat](https://sevenseasentertainment.com/books/living-with-my-old-cat-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|📖|
 |Jan 12|[Spider-Man: Octo-Girl](https://www.viz.com/manga-books/manga/spider-man-octo-girl-volume-4-0/product/9150/paperback "VIZ Media")|4|VIZ Media|🖥️📖|
@@ -336,6 +335,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Jan 19|[Dungeon People](https://sevenseasentertainment.com/books/dungeon-people-vol-7/ "Seven Seas Entertainment")|7|Seven Seas Entertainment|📖|
 |Jan 19|[Eleceed](https://www.penguinrandomhouse.com/books/803004/eleceed-volume-1-by-story-by-jeho-son-art-by-zhena/9798217093496 "Inklore")|1|Inklore|📖|
 |Jan 19|[Footsteps in the Snow](https://yenpress.com/titles/9798400907234-footsteps-in-the-snow "Ize Press")|1|Ize Press|📖|
+|Jan 19|[How to Deal When Your Intimidating Neighbor is Actually an Omega](https://www.penguinrandomhouse.com/books/830929/how-to-deal-when-your-intimidating-neighbor-is-actually-an-omega-3-by-nikuya-inui/9798900740010 "Kodansha")|3|Kodansha|📖|
 |Jan 19|[I Loved Him First!](https://www.penguinrandomhouse.com/books/845141/i-loved-him-first-by-toreta/9798900740928 "Kodansha")|1|Kodansha|📖|
 |Jan 19|[Kaijin Fugeki: Kindled Spirits](https://www.penguinrandomhouse.com/books/834136/kaijin-fugeki-kindled-spirits-7-by-ohgreat/9781647296438 "Kodansha")|7|Kodansha|📖|
 |Jan 19|[Kingdom](https://www.viz.com/manga-books/manga/kingdom-volume-15-0/product/9140/paperback "VIZ Media")|15|VIZ Media|🖥️📖|
@@ -629,7 +629,6 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
-|Mar 02|[365 Days With the Yokai](https://www.penguinrandomhouse.com/books/833341/365-days-with-the-yokai-volume-1-by-kororiyo/9781427887368 "TOKYOPOP")|1|TOKYOPOP|📖|
 |Mar 02|[A Prince of a Friend](https://sevenseasentertainment.com/books/a-prince-of-a-friend-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|📖|
 |Mar 02|[A Reincarnated Carrier's Strategy for Another World](https://sevenseasentertainment.com/books/a-reincarnated-carriers-strategy-for-another-world-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|📖|
 |Mar 02|[As Fish to Water: Where the Forest Meets the Sea](https://sevenseasentertainment.com/books/as-fish-to-water-where-the-forest-meets-the-sea-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
@@ -844,7 +843,6 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Apr 06|[Heaven Official's Blessing (The Comic)](https://www.penguinrandomhouse.com/books/784698/heaven-officials-blessing-the-comic-volume-5-by-original-story-by-mo-xiang-tong-xiu-art-by-starember/9780593984482 "Inklore")|5|Inklore|🖥️📖|
 |Apr 06|[Hitorijime My Hero](https://www.penguinrandomhouse.com/books/845154/hitorijime-my-hero-17-by-memeco-arii/9798900741079 "Kodansha")|17|Kodansha|📖|
 |Apr 06|[IDOL x IDOL STORY!](https://sevenseasentertainment.com/books/idol-x-idol-story-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|📖|
-|Apr 06|[I Got Reincarnated in a (BL) World of Big (Man) Boobs](https://www.penguinrandomhouse.com/books/845130/i-got-reincarnated-in-a-bl-world-of-big-man-boobs-3-by-tsukiji-nao/9798888772966 "Kodansha")|3|Kodansha|📖|
 |Apr 06|[I Swear I Won't Bother You Again!](https://sevenseasentertainment.com/books/i-swear-i-wont-bother-you-again-manga-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|📖|
 |Apr 06|[LastBoss LoveDeath](https://www.penguinrandomhouse.com/books/856911/lastboss-lovedeath-by-written-by-yoshikazu-kuwajima/9781806184897 "Titan Comics")|1|Titan Comics|📖|
 |Apr 06|[Lazy Girl Momogusa](https://sevenseasentertainment.com/books/lazy-girl-momogusa-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|📖|
@@ -866,6 +864,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Apr 06|[The Seven Deadly Sins: Four Knights of the Apocalypse](https://www.penguinrandomhouse.com/books/845111/the-seven-deadly-sins-four-knights-of-the-apocalypse-25-by-nakaba-suzuki/9798900741338 "Kodansha")|25|Kodansha|📖|
 |Apr 06|[The Sky Is But One Roof of the World](https://www.darkhorse.com/books/3017-834/sky-is-but-one-roof-of-the-world-tpb/ "Dark Horse")|1|Dark Horse|📖|
 |Apr 06|[What If My Human Didn't Come Home?](https://sevenseasentertainment.com/books/what-if-my-human-didnt-come-home/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Apr 13|[365 Days With the Yokai](https://www.penguinrandomhouse.com/books/833341/365-days-with-the-yokai-volume-1-by-kororiyo/9781427887368 "TOKYOPOP")|1|TOKYOPOP|📖|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-palacios-paulina/9781427889553 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-paulina-palacios/9781427893949 "TOKYOPOP")|2.1|TOKYOPOP|🖥️|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-paulina-palacios/9781427893956 "TOKYOPOP")|2.2|TOKYOPOP|🖥️|
@@ -981,12 +980,10 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |May 04|[The Limits of High-Spec Marriages](https://www.penguinrandomhouse.com/books/838968/the-limits-of-high-spec-marriages-vol1-by-written-by-susano-hara/9781806185030 "Titan Comics")|1|Titan Comics|📖|
 |May 04|[Welcome to Demon School! Iruma-kun: Devilish Tales - Kalego's Story](https://www.penguinrandomhouse.com/books/840410/welcome-to-demon-school-iruma-kun-devilish-tales---kalegos-story-by-osamu-nishi/9781647296599 "Kodansha")|1|Kodansha|🖥️📖|
 |May 04|[Wet Sand](https://www.penguinrandomhouse.com/books/814847/wet-sand-volume-5-by-doyak/9798217298303 "Inklore")|5|Inklore|🖥️📖|
-|May 04|[What if I Said, "I Love You"? 4](https://www.penguinrandomhouse.com/books/845125/what-if-i-said-i-love-you4-by-kumosoku/9798900741376 "Kodansha")|1|Kodansha|📖|
 |May 04|[Witch Hat Atelier: Special Stories](https://www.penguinrandomhouse.com/books/845089/witch-hat-atelier-special-stories-by-by-jun-esaka-created-and-supervised-by-kamome-shirahama/9798900740676 "Kodansha")|1|Kodansha|📖|
 |May 11|[A Love Too Captivating](https://www.penguinrandomhouse.com/books/840454/a-love-too-captivating-3-by-mia-sorahana/9781647296360 "Kodansha")|3|Kodansha|📖|
 |May 11|[Blaze of Flesh and Blood](https://www.penguinrandomhouse.com/books/840447/blaze-of-flesh-and-blood-2-by-honomi/9781647296964 "Kodansha")|2|Kodansha|📖|
 |May 11|[Colori Colore Creare](https://www.penguinrandomhouse.com/books/858415/colori-colore-creare-vol3-by-written-by-kozue-amano/9781787748835 "Titan Comics")|3|Titan Comics|📖|
-|May 11|[Life Lessons with Uramichi Oniisan](https://www.penguinrandomhouse.com/books/845091/life-lessons-with-uramichi-oniisan-6-by-gku-kuze/9798900741123 "Kodansha")|6|Kodansha|📖|
 |May 11|[Oneira](https://www.penguinrandomhouse.com/books/843436/oneira-volume-1-by-cab/9781427890412 "TOKYOPOP")|1|TOKYOPOP|📖|
 |May 11|[Outsiders](https://www.penguinrandomhouse.com/books/811662/outsiders-vol4-by-written-by-akira-kanou/9781787745773 "Titan Comics")|4|Titan Comics|📖|
 |May 11|[Tank Chair](https://www.penguinrandomhouse.com/books/845103/tank-chair-10-by-manabu-yashiro/9798900741253 "Kodansha")|10|Kodansha|📖|
@@ -1107,6 +1104,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Jun 15|[Cells at Work! Picture Book](https://www.penguinrandomhouse.com/books/824163/cells-at-work-picture-book-4-just-a-cold-just-a-bump-by-story-and-art-by-kumi-makimura-based-on-cells-at-work-by-akane-shimizu/9798888778432 "Kodansha")|4|Kodansha|📖|
 |Jun 15|[Fatale Game](https://www.penguinrandomhouse.com/books/845132/fatale-game-1-by-battan/9798900740591 "Kodansha")|1|Kodansha|📖|
 |Jun 15|[I Love You, Please Dump Me](https://www.penguinrandomhouse.com/books/845137/i-love-you-please-dump-me-by-shizuku-torii/9798900740836 "Kodansha")|2|Kodansha|📖|
+|Jun 15|[Life Lessons with Uramichi Oniisan](https://www.penguinrandomhouse.com/books/845091/life-lessons-with-uramichi-oniisan-6-by-gku-kuze/9798900741123 "Kodansha")|6|Kodansha|📖|
 |Jun 15|[Lonely Deaths Lie Thick as Snow](https://www.penguinrandomhouse.com/books/840461/lonely-deaths-lie-thick-as-snow-8-by-hajime-inoryu/9781647296100 "Kodansha")|8|Kodansha|📖|
 |Jun 15|[MARS 30th Anniversary Edition](https://www.penguinrandomhouse.com/books/815044/mars-30th-anniversary-edition-5-by-fuyumi-soryo/9798888777886 "Kodansha")|5|Kodansha|📖|
 |Jun 15|[Mushishi Collector's Edition](https://www.penguinrandomhouse.com/books/802027/mushishi-collectors-edition-5-by-yuki-urushibara/9798888776384 "Kodansha")|5|Kodansha|📖|
@@ -1154,12 +1152,14 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Jul 06|[Shugo Chara! 20th Anniversary Edition](https://www.penguinrandomhouse.com/books/813114/shugo-chara-20th-anniversary-edition-6-by-peach-pit/9798888777091 "Kodansha")|6|Kodansha|📖|
 |Jul 06|[Tell Me, Dear Butler](https://www.penguinrandomhouse.com/books/859697/tell-me-dear-butler-1-by-michi-masaki/9798900741420 "Kodansha")|1|Kodansha|📖|
 |Jul 06|[The Seven Deadly Sins: Four Knights of the Apocalypse](https://www.penguinrandomhouse.com/books/845112/the-seven-deadly-sins-four-knights-of-the-apocalypse-26-by-nakaba-suzuki/9798900741345 "Kodansha")|26|Kodansha|📖|
+|Jul 06|[What if I Said, "I Love You"? 4](https://www.penguinrandomhouse.com/books/845125/what-if-i-said-i-love-you4-by-kumosoku/9798900741376 "Kodansha")|1|Kodansha|📖|
 |Jul 06|[Whisper Me A Love Song](https://www.penguinrandomhouse.com/books/845126/whisper-me-a-love-song-12-by-eku-takeshima/9798900741383 "Kodansha")|12|Kodansha|📖|
 |Jul 13|[A Sign of Affection](https://www.penguinrandomhouse.com/books/859702/a-sign-of-affection-14-by-suu-morishita/9798900742496 "Kodansha")|14|Kodansha|📖|
 |Jul 13|[FAIRY TAIL: 100 Years Quest](https://www.penguinrandomhouse.com/books/863122/fairy-tail-100-years-quest-24-by-story-and-layouts-by-hiro-mashima-art-by-atsuo-ueda/9798900743356 "Kodansha")|24|Kodansha|📖|
 |Jul 13|[Fan/Girl x Call/Boy](https://www.penguinrandomhouse.com/books/859711/fangirl-x-callboy-3-by-kotora-aoshima/9798900742588 "Kodansha")|3|Kodansha|📖|
 |Jul 13|[Gran Familia](https://www.penguinrandomhouse.com/books/859450/gran-familia-vol5-by-written-by-kenji-hamada/9781787747173 "Titan Comics")|5|Titan Comics|📖|
 |Jul 13|[Heaven Official's Blessing (The Comic)](https://www.penguinrandomhouse.com/books/784699/heaven-officials-blessing-the-comic-volume-6-by-original-story-by-mo-xiang-tong-xiu-art-by-starember/9780593984512 "Inklore")|6|Inklore|🖥️📖|
+|Jul 13|[I Got Reincarnated in a (BL) World of Big (Man) Boobs](https://www.penguinrandomhouse.com/books/845130/i-got-reincarnated-in-a-bl-world-of-big-man-boobs-3-by-tsukiji-nao/9798888772966 "Kodansha")|3|Kodansha|📖|
 |Jul 13|[I See Your Face, Turned Away](https://www.penguinrandomhouse.com/books/845156/i-see-your-face-turned-away-5-by-rumi-ichinohe/9798900741093 "Kodansha")|5|Kodansha|📖|
 |Jul 13|[Kusunoki's Flunking Her High School Glow-Up](https://www.penguinrandomhouse.com/books/859675/kusunokis-flunking-her-high-school-glow-up-8-by-mitsuki-mii/9798900742786 "Kodansha")|8|Kodansha|📖|
 |Jul 13|[Subaru and Subaru](https://www.penguinrandomhouse.com/books/859696/subaru-and-subaru-2-by-shuichi-shigeno/9798900740881 "Kodansha")|2|Kodansha|📖|
