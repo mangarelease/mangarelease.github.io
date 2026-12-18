@@ -373,7 +373,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Mar 23|[Clevatess: The King of Dark Beasts, the Baby, and the Undead Hero](https://yenpress.com/titles/9798855443158-clevatess-the-king-of-dark-beasts-the-baby-and-the-undead-hero-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
 |Mar 23|[Dead Mount Death Play Side Story: Phantom Solitaire's Art of Disguising Oneself as a Supernatural Being](https://yenpress.com/titles/9798855448405-dead-mount-death-play-side-story-phantom-solitaire-s-art-of-disguising-oneself-as-a-supernatural-being-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Mar 23|[Defying Expectations with Gravity Magic to Be Unparalleled](https://yenpress.com/titles/9798855453386-defying-expectations-with-gravity-magic-to-be-unparalleled-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
-|Mar 23|[Desire of the Untouchable Flower](https://yenpress.com/titles/9798855439540-desire-of-the-untouchable-flower-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|Mar 23|[Desire of the Untouchable Flower](https://yenpress.com/titles/9798855439540-desire-of-the-untouchable-flower "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 23|[Exchange Parties with Anthropomorphic Figures](https://yenpress.com/titles/9798855426823-exchange-parties-with-anthropomorphic-figures "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 23|[Goblin Slayer Side Story: Year One](https://yenpress.com/titles/9798855448467-goblin-slayer-side-story-year-one-vol-14-manga "Yen Press")|14|Yen Press|🖥️📖|
 |Mar 23|[Good Night, My Little Bird](https://sevenseasentertainment.com/books/good-night-my-little-bird/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
@@ -396,7 +396,6 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Mar 23|[Planarian Humans: The Complete Omnibus](https://yenpress.com/titles/9798855432947-planarian-humans-the-complete-omnibus "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 23|[Rock Is a Lady's Modesty](https://yenpress.com/titles/9798855408034-rock-is-a-lady-s-modesty-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Mar 23|[Sacrificial Princess and the King of Beasts Heir: White Rabbit and the Prince of Beasts](https://yenpress.com/titles/9798855404852-sacrificial-princess-and-the-king-of-beasts-heir-white-rabbit-and-the-prince-of-beasts-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
-|Mar 23|[Secrets of the Silent Witch](https://yenpress.com/titles/9798855439922-secrets-of-the-silent-witch-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Mar 23|[Shino & Ren](https://yenpress.com/titles/9798855451597-shino-ren-vol-3-manga "Yen Press")|3|Yen Press|🖥️📖|
 |Mar 23|[Shy](https://yenpress.com/titles/9798855402575-shy-vol-14 "Yen Press")|14|Yen Press|🖥️📖|
 |Mar 23|[Singularity Love: A Kenji Tsurubuchi Collection](https://yenpress.com/titles/9798855426809-singularity-love-a-kenji-tsurubuchi-collection "Yen Press")|1|Yen Press|🖥️📖|
@@ -419,6 +418,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Mar 30|[Disney Stitch! Cute and Sassy](https://www.penguinrandomhouse.com/books/837124/disney-stitch-cute-and-sassy-by-tokyopop/9781427889508 "TOKYOPOP")|1|TOKYOPOP|🖥️📖|
 |Mar 30|[Disney Stitch! Cute and Sassy](https://www.penguinrandomhouse.com/books/837124/disney-stitch-cute-and-sassy-by-tokyopop/9781427892935 "TOKYOPOP")|2|TOKYOPOP|🖥️<span class="hidden">📖</span>|
 |Mar 30|[I See You, Aizawa-san!](https://sevenseasentertainment.com/books/i-see-you-aizawa-san-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Mar 30|[Secrets of the Silent Witch](https://yenpress.com/titles/9798855439922-secrets-of-the-silent-witch-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 
 ### April
 

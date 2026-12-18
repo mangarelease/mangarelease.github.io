@@ -756,7 +756,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Mar 23|[Cosmic Censorship](https://www.penguinrandomhouse.com/books/826385/cosmic-censorship-vol4-by-written-by-ryu-ichi-sadamatsu/9781787745742 "Titan Comics")|4|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Mar 23|[Dead Mount Death Play Side Story: Phantom Solitaire's Art of Disguising Oneself as a Supernatural Being](https://yenpress.com/titles/9798855448405-dead-mount-death-play-side-story-phantom-solitaire-s-art-of-disguising-oneself-as-a-supernatural-being-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Mar 23|[Defying Expectations with Gravity Magic to Be Unparalleled](https://yenpress.com/titles/9798855453386-defying-expectations-with-gravity-magic-to-be-unparalleled-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
-|Mar 23|[Desire of the Untouchable Flower](https://yenpress.com/titles/9798855439540-desire-of-the-untouchable-flower-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|Mar 23|[Desire of the Untouchable Flower](https://yenpress.com/titles/9798855439540-desire-of-the-untouchable-flower "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 23|[Exchange Parties with Anthropomorphic Figures](https://yenpress.com/titles/9798855426823-exchange-parties-with-anthropomorphic-figures "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 23|[From Villainess to Healer: I Know the Cheat to Change My Fate](https://yenpress.com/titles/9781718333642-from-villainess-to-healer-i-know-the-cheat-to-change-my-fate-volume-3-manga "J-Novel Club")|3|J-Novel Club|<span class="hidden">🖥️</span>📖|
 |Mar 23|[Goblin Slayer Side Story: Year One](https://yenpress.com/titles/9798855448467-goblin-slayer-side-story-year-one-vol-14-manga "Yen Press")|14|Yen Press|🖥️📖|
@@ -788,7 +788,6 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Mar 23|[Planarian Humans: The Complete Omnibus](https://yenpress.com/titles/9798855432947-planarian-humans-the-complete-omnibus "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 23|[Rock Is a Lady's Modesty](https://yenpress.com/titles/9798855408034-rock-is-a-lady-s-modesty-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Mar 23|[Sacrificial Princess and the King of Beasts Heir: White Rabbit and the Prince of Beasts](https://yenpress.com/titles/9798855404852-sacrificial-princess-and-the-king-of-beasts-heir-white-rabbit-and-the-prince-of-beasts-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
-|Mar 23|[Secrets of the Silent Witch](https://yenpress.com/titles/9798855439922-secrets-of-the-silent-witch-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Mar 23|[She Professed Herself Pupil of the Wise Man](https://sevenseasentertainment.com/books/she-professed-herself-pupil-of-the-wise-man-manga-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Mar 23|[Shino & Ren](https://yenpress.com/titles/9798855451597-shino-ren-vol-3-manga "Yen Press")|3|Yen Press|🖥️📖|
 |Mar 23|[Shy](https://yenpress.com/titles/9798855402575-shy-vol-14 "Yen Press")|14|Yen Press|🖥️📖|
@@ -834,6 +833,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Mar 30|[OMORI](https://www.penguinrandomhouse.com/books/852307/omori-4-by-omocat/9781647297084 "Kodansha")|4|Kodansha|<span class="hidden">🖥️</span>📖|
 |Mar 30|[Parallel Paradise](https://sevenseasentertainment.com/books/parallel-paradise-vol-29/ "Seven Seas Entertainment")|29|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Mar 30|[Raven Saga, vol. 3](https://www.penguinrandomhouse.com/books/833598/raven-saga-vol-3-by-chihiro-howe/9781834110561 "WEBTOON Unscrolled")|3|WEBTOON Unscrolled|<span class="hidden">🖥️</span>📖|
+|Mar 30|[Secrets of the Silent Witch](https://yenpress.com/titles/9798855439922-secrets-of-the-silent-witch-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Mar 30|[The Heroic Legend of Arslan](https://www.penguinrandomhouse.com/books/845109/the-heroic-legend-of-arslan-24-by-story-by-yoshiki-tanaka-art-by-hiromu-arakawa/9798900741314 "Kodansha")|24|Kodansha|<span class="hidden">🖥️</span>📖|
 |Mar 30|[The Legendary Witch Is Reborn as an Oppressed Princess](https://www.penguinrandomhouse.com/books/840689/the-legendary-witch-is-reborn-as-an-oppressed-princess-vol2-by-written-by-touko-amekawa/9781787749399 "Titan Comics")|2|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Mar 30|[Tune In to the Midnight Heart](https://www.penguinrandomhouse.com/books/830921/tune-in-to-the-midnight-heart-11-by-masakuni-igarashi/9798888779934 "Kodansha")|11|Kodansha|<span class="hidden">🖥️</span>📖|
