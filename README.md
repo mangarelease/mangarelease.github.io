@@ -253,8 +253,8 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
-|Jan 05|[Apprentice Nail Artist in a Foreign Land](https://www.penguinrandomhouse.com/books/852484/apprentice-nail-artist-in-a-foreign-land-volume-3-by-marukawa/9781427893246 "TOKYOPOP")|3.1|TOKYOPOP|🖥️|
-|Jan 05|[Apprentice Nail Artist in a Foreign Land](https://www.penguinrandomhouse.com/books/852484/apprentice-nail-artist-in-a-foreign-land-volume-3-by-marukawa/9781427893253 "TOKYOPOP")|3.2|TOKYOPOP|🖥️|
+|Jan 05|[Apprentice Nail Artist in a Foreign Land](https://www.penguinrandomhouse.com/books/852484/apprentice-nail-artist-in-a-foreign-land-volume-3-by-marukawa/9781427893253 "TOKYOPOP")|3.1|TOKYOPOP|🖥️|
+|Jan 05|[Apprentice Nail Artist in a Foreign Land](https://www.penguinrandomhouse.com/books/869213/apprentice-nail-artist-in-a-foreign-land-volume-3-by-marukawa/9781427893246 "TOKYOPOP")|3.2|TOKYOPOP|🖥️|
 |Jan 05|[Asobi Asobase Omnibus](https://www.darkhorse.com/books/3017-006/asobi-asobase-omnibus-volume-1-tpb/ "Dark Horse")|1|Dark Horse|📖|
 |Jan 05|[Colori Colore Creare](https://www.penguinrandomhouse.com/books/833048/colori-colore-creare-vol2-by-written-by-kozue-amano/9781787748828 "Titan Comics")|2|Titan Comics|📖|
 |Jan 05|[Deep 3](https://www.penguinrandomhouse.com/books/833309/deep-3-volume-5-by-mitsuhiro-mizuno/9781427888426 "TOKYOPOP")|5|TOKYOPOP|🖥️📖|
@@ -561,6 +561,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Feb 23|[Bride of the Barrier Master](https://yenpress.com/titles/9798855448733-bride-of-the-barrier-master-vol-7-manga "Yen Press")|7|Yen Press|🖥️📖|
 |Feb 23|[Cat-Life Balance](https://www.penguinrandomhouse.com/books/845145/cat-life-balance-3-by-akari-otokawa/9798900740980 "Kodansha")|3|Kodansha|📖|
 |Feb 23|[Dead Mount Death Play](https://yenpress.com/titles/9798855448429-dead-mount-death-play-vol-16 "Yen Press")|16|Yen Press|🖥️📖|
+|Feb 23|[Disney Stitch!](https://www.penguinrandomhouse.com/books/803407/disney-stitch-volume-1-full-color-edition-by-yumi-tsukurino/9781427884268 "TOKYOPOP")|1|TOKYOPOP|📖|
 |Feb 23|[Don't Call it Mystery (Omnibus)](https://sevenseasentertainment.com/books/dont-call-it-mystery-omnibus-vol-15-16/ "Seven Seas Entertainment")|15-16|Seven Seas Entertainment|📖|
 |Feb 23|[DUNGEON DIVE: Aim for the Deepest Level](https://sevenseasentertainment.com/books/dungeon-dive-aim-for-the-deepest-level-manga-vol-9/ "Seven Seas Entertainment")|9|Seven Seas Entertainment|📖|
 |Feb 23|[Eko Eko Azarak Reborn](https://www.penguinrandomhouse.com/books/859448/eko-eko-azarak-reborn-vol3-by-written-by-yamada-jta/9781787747050 "Titan Comics")|3|Titan Comics|📖|
@@ -813,7 +814,6 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Mar 30|[Amamiya-san is the Cutest…and I'm a Close Second!](https://sevenseasentertainment.com/books/amamiya-san-is-the-cutest-and-im-a-close-second-manga-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Mar 30|[A Ninja and an Assassin Under One Roof](https://sevenseasentertainment.com/books/a-ninja-and-an-assassin-under-one-roof-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|📖|
 |Mar 30|[Chainsmoker Cat](https://sevenseasentertainment.com/books/chainsmoker-cat-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|📖|
-|Mar 30|[Disney Stitch!](https://www.penguinrandomhouse.com/books/803407/disney-stitch-volume-1-full-color-edition-by-yumi-tsukurino/9781427884268 "TOKYOPOP")|1|TOKYOPOP|📖|
 |Mar 30|[Disney Stitch! Cute and Sassy](https://www.penguinrandomhouse.com/books/837124/disney-stitch-cute-and-sassy-by-tokyopop/9781427889508 "TOKYOPOP")|1|TOKYOPOP|🖥️📖|
 |Mar 30|[Disney Stitch! Cute and Sassy](https://www.penguinrandomhouse.com/books/837124/disney-stitch-cute-and-sassy-by-tokyopop/9781427892935 "TOKYOPOP")|2|TOKYOPOP|🖥️|
 |Mar 30|[Doom Breaker, vol. 4](https://www.penguinrandomhouse.com/books/838397/doom-breaker-vol-4-by-blue-deep/9781834110868 "WEBTOON Unscrolled")|4|WEBTOON Unscrolled|📖|
