@@ -1269,6 +1269,12 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Sep 14|[Rainy Day Serenade Omnibus](https://www.penguinrandomhouse.com/books/826318/rainy-day-serenade-omnibus-3-vol-5-6-by-haruka-kawachi/9798888779279 "Kodansha")|3|Kodansha|<span class="hidden">🖥️</span>📖|
 |Sep 14|[Wandance](https://www.penguinrandomhouse.com/books/866889/wandance-16-by-coffee/9798900744988 "Kodansha")|16|Kodansha|<span class="hidden">🖥️</span>📖|
 |Sep 14|[Wistoria: Wand and Sword](https://www.penguinrandomhouse.com/books/863121/wistoria-wand-and-sword-16-by-story-by-fujino-omori-manga-by-toshi-aoi/9798900743349 "Kodansha")|16|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 21|[Dig It](https://www.penguinrandomhouse.com/books/866922/dig-it-3-by-yoshidamaru/9798900743516 "Kodansha")|3|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 21|[Eleceed](https://www.penguinrandomhouse.com/books/806891/eleceed-volume-2-by-story-by-jeho-son-illustrated-by-zhena/9798217094356 "Inklore")|2|Inklore|<span class="hidden">🖥️</span>📖|
+|Sep 21|[Fall in Love, You False Angels](https://www.penguinrandomhouse.com/books/859710/fall-in-love-you-false-angels-7-by-coco-uzuki/9798900742571 "Kodansha")|7|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 21|[Gachiakuta](https://www.penguinrandomhouse.com/books/845150/gachiakuta-18-by-by-kei-urana-graffiti-designs-by-hideyoshi-andou/9798900741031 "Kodansha")|18|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 21|[Sheltering Eaves](https://www.penguinrandomhouse.com/books/859682/sheltering-eaves-7-by-rie-aruga/9798900742854 "Kodansha")|7|Kodansha|<span class="hidden">🖥️</span>📖|
+|Sep 21|[WIND BREAKER](https://www.penguinrandomhouse.com/books/859692/wind-breaker-26-by-satoru-nii/9798900742960 "Kodansha")|26|Kodansha|<span class="hidden">🖥️</span>📖|
 
 ### October
 
