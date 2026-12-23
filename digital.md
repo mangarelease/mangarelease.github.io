@@ -544,9 +544,53 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |Jun 01|[My Sword Saint Master Is Too Cute to Live With!](https://sevenseasentertainment.com/books/my-sword-saint-master-is-too-cute-to-live-with-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Jun 15|[Beware the Villainess!](https://yenpress.com/titles/9798400907241-beware-the-villainess-vol-11 "Ize Press")|11|Ize Press|🖥️📖|
+|Jun 15|[Codename: Anastasia](https://yenpress.com/titles/9798400906572-codename-anastasia-vol-2 "Ize Press")|2|Ize Press|🖥️📖|
+|Jun 15|[Love So Pure](https://yenpress.com/titles/9798400907067-love-so-pure-vol-3 "Ize Press")|3|Ize Press|🖥️📖|
+|Jun 15|[Marriage of Convenience](https://yenpress.com/titles/9798400905339-marriage-of-convenience-vol-8 "Ize Press")|8|Ize Press|🖥️📖|
+|Jun 15|[Not-Sew-Wicked Stepmom](https://yenpress.com/titles/9798400906725-not-sew-wicked-stepmom-vol-11 "Ize Press")|11|Ize Press|🖥️📖|
+|Jun 15|[Reunion](https://yenpress.com/titles/9798400905698-reunion-vol-3 "Ize Press")|3|Ize Press|🖥️📖|
+|Jun 15|[Solo Leveling](https://yenpress.com/titles/9798400907524-solo-leveling-vol-3-spanish-edition-comic "Ize Press")|3|Ize Press|🖥️📖|
+|Jun 15|[SSS-Class Revival Hunter](https://yenpress.com/titles/9798400904035-sss-class-revival-hunter-vol-7 "Ize Press")|7|Ize Press|🖥️📖|
 |Jun 15|[The Red Sleeve](https://www.penguinrandomhouse.com/books/812809/the-red-sleeve-volume-1-by-original-story-by-kang-mikang-art-by-creativesumm-adapted-by-dopamine-storyboard-by-lee-ji-yong/9798217298204 "Inklore")|1|Inklore|🖥️📖|
 |Jun 15|[Welcome to Demon School! Iruma-kun](https://www.penguinrandomhouse.com/books/840433/welcome-to-demon-school-iruma-kun-26-by-osamu-nishi/9781647296674 "Kodansha")|26|Kodansha|🖥️📖|
+|Jun 22|[Battlefront of the Great Powers](https://yenpress.com/titles/9798855428582-battlefront-of-the-great-powers-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
+|Jun 22|[Battle Royale Deluxe Edition](https://yenpress.com/titles/9798855431506-battle-royale-deluxe-edition-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
+|Jun 22|[Black Butler](https://yenpress.com/titles/9798855455335-black-butler-vol-36 "Yen Press")|36|Yen Press|🖥️📖|
+|Jun 22|[Bocchi the Rock! Comic Anthology](https://yenpress.com/titles/9798855428179-bocchi-the-rock-comic-anthology-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Dara-san of Reiwa](https://yenpress.com/titles/9798855425208-dara-san-of-reiwa-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Days with My Stepsister](https://yenpress.com/titles/9798855455083-days-with-my-stepsister-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
+|Jun 22|[Gals Can't Be Kind to Otaku?!](https://yenpress.com/titles/9798855422931-gals-can-t-be-kind-to-otaku-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
+|Jun 22|[How to Keep a Human](https://yenpress.com/titles/9798855425413-how-to-keep-a-human-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Jun 22|[In Another World, My Sister Stole My Name](https://yenpress.com/titles/9798855453164-in-another-world-my-sister-stole-my-name-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Is It Wrong to Try to Pick Up Girls in a Dungeon? II](https://yenpress.com/titles/9798855453324-is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-ii-vol-7-manga "Yen Press")|7|Yen Press|🖥️📖|
+|Jun 22|[Keyaki Shopping District's Sakura Bathhouse](https://yenpress.com/titles/9798855450699-keyaki-shopping-district-s-sakura-bathhouse-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Jun 22|[Konosuba: God's Blessing on This Wonderful World!](https://yenpress.com/titles/9798855448559-konosuba-god-s-blessing-on-this-wonderful-world-vol-22-manga "Yen Press")|22|Yen Press|🖥️📖|
+|Jun 22|[Kunon the Sorcerer Can See](https://yenpress.com/titles/9798855439397-kunon-the-sorcerer-can-see-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
+|Jun 22|[Let This Grieving Soul Retire](https://yenpress.com/titles/9798855450439-let-this-grieving-soul-retire-vol-12-manga "Yen Press")|12|Yen Press|🖥️📖|
+|Jun 22|[Mad Miniscape](https://yenpress.com/titles/9798855438437-mad-miniscape-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
+|Jun 22|[Maiden of the Needle](https://yenpress.com/titles/9798855452556-maiden-of-the-needle-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
+|Jun 22|[Meiji-Era Master-and-Servant Tungsten](https://yenpress.com/titles/9798855436501-meiji-era-master-and-servant-tungsten-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Jun 22|[Minato's Laundromat](https://yenpress.com/titles/9798855453188-minato-s-laundromat-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
+|Jun 22|[My Super-Cute Black Mage!](https://yenpress.com/titles/9798855418019-my-super-cute-black-mage-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
+|Jun 22|[Neighborhood Craftsmen: Stories from Kanda's Gokura-chou](https://yenpress.com/titles/9798855452679-neighborhood-craftsmen-stories-from-kanda-s-gokura-chou-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Jun 22|[No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!](https://yenpress.com/titles/9798855448320-no-matter-how-i-look-at-it-it-s-you-guys-fault-i-m-not-popular-vol-28 "Yen Press")|28|Yen Press|🖥️📖|
+|Jun 22|[Please Put Them On, Takamine-san](https://yenpress.com/titles/9798855449945-please-put-them-on-takamine-san-vol-11 "Yen Press")|11|Yen Press|🖥️📖|
+|Jun 22|[Reincarnation Coliseum](https://yenpress.com/titles/9798855438635-reincarnation-coliseum-vol-5-manga "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Sasaki and Miyano](https://yenpress.com/titles/9798855449037-sasaki-and-miyano-vol-11 "Yen Press")|11|Yen Press|🖥️📖|
+|Jun 22|[Scenes from Awajima](https://yenpress.com/titles/9798855428964-scenes-from-awajima-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
+|Jun 22|[Shadows House](https://yenpress.com/titles/9798855403534-shadows-house-vol-13 "Yen Press")|13|Yen Press|🖥️📖|
+|Jun 22|[She Loves to Cook, and She Loves to Eat](https://yenpress.com/titles/9798855452655-she-loves-to-cook-and-she-loves-to-eat-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
+|Jun 22|[Slasher Maidens](https://yenpress.com/titles/9798855451122-slasher-maidens-vol-15 "Yen Press")|15|Yen Press|🖥️📖|
+|Jun 22|[So I'm a Spider, So What?](https://yenpress.com/titles/9798855455120-so-i-m-a-spider-so-what-vol-16-manga "Yen Press")|16|Yen Press|🖥️📖|
+|Jun 22|[Spice and Wolf Diner: Gourmet Exploration](https://yenpress.com/titles/9798855441338-spice-and-wolf-diner-gourmet-exploration "Yen Press")|1|Yen Press|🖥️📖|
+|Jun 22|[The Alchemist Who Survived Now Dreams of a Quiet City Life II](https://yenpress.com/titles/9798855453713-the-alchemist-who-survived-now-dreams-of-a-quiet-city-life-ii-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
 |Jun 22|[The Broken Ring](https://www.penguinrandomhouse.com/books/828853/the-broken-ring-volume-4-by-art-by-cheong-gwa-adapted-by-chokam-original-story-by-chacha-kim/9798217374519 "Inklore")|4|Inklore|🖥️📖|
+|Jun 22|[The Fiancee Chosen by the Ring](https://yenpress.com/titles/9798855453201-the-fiancee-chosen-by-the-ring-vol-8 "Yen Press")|8|Yen Press|🖥️📖|
+|Jun 22|[The Heir to Amagiri Exorcisms](https://yenpress.com/titles/9798855440904-the-heir-to-amagiri-exorcisms-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|Jun 22|[The Holy Grail of Eris](https://yenpress.com/titles/9798855440249-the-holy-grail-of-eris-vol-13-manga "Yen Press")|13|Yen Press|🖥️📖|
+|Jun 22|[The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat](https://yenpress.com/titles/9798855451146-the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
+|Jun 22|[Tougen Anki: Legend of the Cursed Blood](https://yenpress.com/titles/9798855400038-tougen-anki-legend-of-the-cursed-blood-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Jun 29|[Disney Manga: Stitch!](https://www.penguinrandomhouse.com/books/837130/disney-manga-stitch-volume-2-full-color-edition-by-yumi-tsukurino/9781427889744 "TOKYOPOP")|2.2|TOKYOPOP|🖥️📖|
 
 ### July

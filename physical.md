@@ -332,7 +332,6 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 19|[Eleceed](https://www.penguinrandomhouse.com/books/803004/eleceed-volume-1-by-story-by-jeho-son-art-by-zhena/9798217093496 "Inklore")|1|Inklore|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Footsteps in the Snow](https://yenpress.com/titles/9798400907234-footsteps-in-the-snow "Ize Press")|1|Ize Press|<span class="hidden">🖥️</span>📖|
 |Jan 19|[How to Deal When Your Intimidating Neighbor is Actually an Omega](https://www.penguinrandomhouse.com/books/830929/how-to-deal-when-your-intimidating-neighbor-is-actually-an-omega-3-by-nikuya-inui/9798900740010 "Kodansha")|3|Kodansha|<span class="hidden">🖥️</span>📖|
-|Jan 19|[I Loved Him First!](https://www.penguinrandomhouse.com/books/845141/i-loved-him-first-by-toreta/9798900740928 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Kaijin Fugeki: Kindled Spirits](https://www.penguinrandomhouse.com/books/834136/kaijin-fugeki-kindled-spirits-7-by-ohgreat/9781647296438 "Kodansha")|7|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Kingdom](https://www.viz.com/manga-books/manga/kingdom-volume-15-0/product/9140/paperback "VIZ Media")|15|VIZ Media|🖥️📖|
 |Jan 19|[Kitayama and Minamiya](https://sevenseasentertainment.com/books/kitayama-and-minamiya-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
@@ -340,7 +339,6 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 19|[My New Life as a Cat](https://sevenseasentertainment.com/books/my-new-life-as-a-cat-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Myther](https://www.penguinrandomhouse.com/books/830932/myther-1-by-teki-yatsuda/9798888779361 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Nakamura-san, the Uninvited Gyaru](https://sevenseasentertainment.com/books/nakamura-san-the-uninvited-gyaru-vol-7/ "Seven Seas Entertainment")|7|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
-|Jan 19|[Nina the Starry Bride](https://www.penguinrandomhouse.com/books/845095/nina-the-starry-bride-18-by-rikachi/9798900741178 "Kodansha")|18|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Omega Megaera](https://www.penguinrandomhouse.com/books/800464/omega-megaera-7-by-maki-marukido/9798888775974 "Kodansha")|7|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Omniscient Reader's Viewpoint](https://yenpress.com/titles/9798400904448-omniscient-reader-s-viewpoint-vol-13 "Ize Press")|13|Ize Press|<span class="hidden">🖥️</span>📖|
 |Jan 19|[One-Punch Man](https://www.viz.com/manga-books/manga/one-punch-man-volume-35-0/product/9147/paperback "VIZ Media")|35|VIZ Media|🖥️📖|
@@ -350,7 +348,6 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 19|[Reborn as an Aristocratic Scoundrel, I Broke the Game and Mastered Magic Beyond Limits!](https://sevenseasentertainment.com/books/reborn-as-an-aristocratic-scoundrel-i-broke-the-game-and-mastered-magic-beyond-limits-manga-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Record of Chrono's War: Apparently I'm Only the Strongest in Bed](https://sevenseasentertainment.com/books/record-of-chronos-war-apparently-im-only-the-strongest-in-bed-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Jan 19|[Record of Ragnarok](https://www.viz.com/manga-books/manga/record-of-ragnarok-volume-21-0/product/9151/paperback "VIZ Media")|21|VIZ Media|🖥️📖|
-|Jan 19|[Rent-A-Girlfriend](https://www.penguinrandomhouse.com/books/808562/rent-a-girlfriend-40-by-reiji-miyajima/9798888776827 "Kodansha")|40|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Reunion](https://yenpress.com/titles/9798400905674-reunion-vol-2 "Ize Press")|2|Ize Press|🖥️📖|
 |Jan 19|[Sheltering Eaves](https://www.penguinrandomhouse.com/books/830919/sheltering-eaves-6-by-rie-aruga/9798888779910 "Kodansha")|6|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Solo Leveling: Ragnarok](https://yenpress.com/titles/9798400904813-solo-leveling-ragnarok-vol-3-comic "Ize Press")|3|Ize Press|🖥️📖|
@@ -391,6 +388,7 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 26|[Harem Camp!](https://sevenseasentertainment.com/books/harem-camp-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Hell Is Dark with No Flowers](https://yenpress.com/titles/9781975370459-hell-is-dark-with-no-flowers-vol-5-manga "Yen Press")|5|Yen Press|🖥️📖|
 |Jan 26|[If It's You, I Might Try Falling in Love](https://yenpress.com/titles/9798855405071-if-it-s-you-i-might-try-falling-in-love-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
+|Jan 26|[I Loved Him First!](https://www.penguinrandomhouse.com/books/845141/i-loved-him-first-by-toreta/9798900740928 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Imitation](https://yenpress.com/titles/9798855412826-imitation-vol-10 "Yen Press")|10|Yen Press|🖥️📖|
 |Jan 26|[I SAY](https://sevenseasentertainment.com/books/i-say/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Jan 26|[Isshiki-san Wants to Know About Love](https://yenpress.com/titles/9798855447682-isshiki-san-wants-to-know-about-love-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
@@ -407,7 +405,9 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jan 26|[Mignon: Special Box Set w/USB](https://yenpress.com/titles/9798400906855-mignon-special-box-set-w-usb "Ize Press")|1|Ize Press|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Miss Kobayashi's Dragon Maid: Kanna's Daily Life](https://sevenseasentertainment.com/books/miss-kobayashis-dragon-maid-kannas-daily-life-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 26|[My First Love with You Again](https://yenpress.com/titles/9798855432046-my-first-love-with-you-again-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|Jan 26|[Nina the Starry Bride](https://www.penguinrandomhouse.com/books/845095/nina-the-starry-bride-18-by-rikachi/9798900741178 "Kodansha")|18|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Operation: True Love, vol. 2](https://www.penguinrandomhouse.com/books/833599/operation-true-love-vol-2-by-kkokkalee/9781834110578 "WEBTOON Unscrolled")|2|WEBTOON Unscrolled|<span class="hidden">🖥️</span>📖|
+|Jan 26|[Rent-A-Girlfriend](https://www.penguinrandomhouse.com/books/808562/rent-a-girlfriend-40-by-reiji-miyajima/9798888776827 "Kodansha")|40|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Sharkmaid of the Shore](https://yenpress.com/titles/9798855438017-sharkmaid-of-the-shore-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 26|[Snowmelt and Agapanthus](https://yenpress.com/titles/9798855438055-snowmelt-and-agapanthus-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 26|[Spy Classroom 4th Period: Bonfire](https://yenpress.com/titles/9798855430554-spy-classroom-4th-period-bonfire-vol-2-manga "Yen Press")|2|Yen Press|<span class="hidden">🖥️</span>📖|
@@ -851,7 +851,6 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Apr 06|[The Seven Deadly Sins: Four Knights of the Apocalypse](https://www.penguinrandomhouse.com/books/845111/the-seven-deadly-sins-four-knights-of-the-apocalypse-25-by-nakaba-suzuki/9798900741338 "Kodansha")|25|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 06|[The Sky Is But One Roof of the World](https://www.darkhorse.com/books/3017-834/sky-is-but-one-roof-of-the-world-tpb/ "Dark Horse")|1|Dark Horse|<span class="hidden">🖥️</span>📖|
 |Apr 06|[What If My Human Didn't Come Home?](https://sevenseasentertainment.com/books/what-if-my-human-didnt-come-home/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
-|Apr 13|[365 Days With the Yokai](https://www.penguinrandomhouse.com/books/833341/365-days-with-the-yokai-volume-1-by-kororiyo/9781427887368 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-palacios-paulina/9781427889553 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
 |Apr 13|[At 25:00 in Akasaka](https://sevenseasentertainment.com/books/at-2500-in-akasaka-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Apr 13|[BABY.](https://www.penguinrandomhouse.com/books/859463/baby-vol3-by-written-by-chang-sheng/9781787748798 "Titan Comics")|3|Titan Comics|<span class="hidden">🖥️</span>📖|
@@ -891,6 +890,7 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Apr 20|[Tomb Raider King](https://yenpress.com/titles/9798400906688-tomb-raider-king-vol-18 "Ize Press")|18|Ize Press|🖥️📖|
 |Apr 20|[Welcome to Demon School! Iruma-kun](https://www.penguinrandomhouse.com/books/840412/welcome-to-demon-school-iruma-kun-25-by-osamu-nishi/9781647296667 "Kodansha")|25|Kodansha|🖥️📖|
 |Apr 20|[Whale Star: The Gyeongseong Mermaid](https://yenpress.com/titles/9798400907791-whale-star-the-gyeongseong-mermaid-vol-1 "Ize Press")|1|Ize Press|<span class="hidden">🖥️</span>📖|
+|Apr 27|[365 Days With the Yokai](https://www.penguinrandomhouse.com/books/833341/365-days-with-the-yokai-volume-1-by-kororiyo/9781427887368 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
 |Apr 27|[About a Place in the Kinki Region](https://yenpress.com/titles/9798855425710-about-a-place-in-the-kinki-region-vol-1-manga "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[After Midnight Skin](https://yenpress.com/titles/9798855430684-after-midnight-skin-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[Agents of the Four Seasons: Dance of Spring](https://yenpress.com/titles/9798855435993-agents-of-the-four-seasons-dance-of-spring-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
@@ -1083,28 +1083,78 @@ description: "Physical print releases for licensed English manga, manhwa, manhua
 |Jun 08|[The Serenade of Spring Thunder](https://www.penguinrandomhouse.com/books/840451/the-serenade-of-spring-thunder-1-by-nikki-asada/9781647296612 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jun 08|[Welcome to Ghost Mansion](https://www.penguinrandomhouse.com/books/867906/welcome-to-ghost-mansion-vol5-by-written-by-nebukuro/9781806185238 "Titan Comics")|5|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jun 08|[Wistoria: Wand and Sword](https://www.penguinrandomhouse.com/books/845128/wistoria-wand-and-sword-15-by-story-by-fujino-omori-manga-by-toshi-aoi/9798900741406 "Kodansha")|15|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 15|[Beware the Villainess!](https://yenpress.com/titles/9798400907241-beware-the-villainess-vol-11 "Ize Press")|11|Ize Press|🖥️📖|
 |Jun 15|[Cells at Work! Picture Book](https://www.penguinrandomhouse.com/books/824163/cells-at-work-picture-book-4-just-a-cold-just-a-bump-by-story-and-art-by-kumi-makimura-based-on-cells-at-work-by-akane-shimizu/9798888778432 "Kodansha")|4|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 15|[Codename: Anastasia](https://yenpress.com/titles/9798400906572-codename-anastasia-vol-2 "Ize Press")|2|Ize Press|🖥️📖|
 |Jun 15|[Fatale Game](https://www.penguinrandomhouse.com/books/845132/fatale-game-1-by-battan/9798900740591 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jun 15|[I Love You, Please Dump Me](https://www.penguinrandomhouse.com/books/845137/i-love-you-please-dump-me-by-shizuku-torii/9798900740836 "Kodansha")|2|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jun 15|[Life Lessons with Uramichi Oniisan](https://www.penguinrandomhouse.com/books/845091/life-lessons-with-uramichi-oniisan-6-by-gku-kuze/9798900741123 "Kodansha")|6|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jun 15|[Lonely Deaths Lie Thick as Snow](https://www.penguinrandomhouse.com/books/840461/lonely-deaths-lie-thick-as-snow-8-by-hajime-inoryu/9781647296100 "Kodansha")|8|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 15|[Love So Pure](https://yenpress.com/titles/9798400907067-love-so-pure-vol-3 "Ize Press")|3|Ize Press|🖥️📖|
+|Jun 15|[Marriage of Convenience](https://yenpress.com/titles/9798400905339-marriage-of-convenience-vol-8 "Ize Press")|8|Ize Press|🖥️📖|
 |Jun 15|[MARS 30th Anniversary Edition](https://www.penguinrandomhouse.com/books/815044/mars-30th-anniversary-edition-5-by-fuyumi-soryo/9798888777886 "Kodansha")|5|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 15|[Merry Marbling](https://yenpress.com/titles/9798400906039-merry-marbling-vol-3 "Ize Press")|3|Ize Press|<span class="hidden">🖥️</span>📖|
 |Jun 15|[Mushishi Collector's Edition](https://www.penguinrandomhouse.com/books/802027/mushishi-collectors-edition-5-by-yuki-urushibara/9798888776384 "Kodansha")|5|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 15|[Not-Sew-Wicked Stepmom](https://yenpress.com/titles/9798400906725-not-sew-wicked-stepmom-vol-11 "Ize Press")|11|Ize Press|🖥️📖|
+|Jun 15|[Not Your Typical Reincarnation Story](https://yenpress.com/titles/9798400905032-not-your-typical-reincarnation-story-vol-3 "Ize Press")|3|Ize Press|<span class="hidden">🖥️</span>📖|
 |Jun 15|[Rainy Day Serenade Omnibus](https://www.penguinrandomhouse.com/books/826317/rainy-day-serenade-omnibus-2-vol-3-4-by-haruka-kawachi/9798888779262 "Kodansha")|2|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 15|[Reunion](https://yenpress.com/titles/9798400905698-reunion-vol-3 "Ize Press")|3|Ize Press|🖥️📖|
+|Jun 15|[Solo Leveling](https://yenpress.com/titles/9798400907524-solo-leveling-vol-3-spanish-edition-comic "Ize Press")|3|Ize Press|🖥️📖|
+|Jun 15|[SSS-Class Revival Hunter](https://yenpress.com/titles/9798400904035-sss-class-revival-hunter-vol-7 "Ize Press")|7|Ize Press|🖥️📖|
 |Jun 15|[The Red Sleeve](https://www.penguinrandomhouse.com/books/812809/the-red-sleeve-volume-1-by-original-story-by-kang-mikang-art-by-creativesumm-adapted-by-dopamine-storyboard-by-lee-ji-yong/9798217298204 "Inklore")|1|Inklore|🖥️📖|
 |Jun 15|[The Regalia of the Underdog](https://www.penguinrandomhouse.com/books/834027/the-regalia-of-the-underdog-vol1-by-written-by-shinachiku/9781787748804 "Titan Comics")|1|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jun 15|[Tojima Wants to be a Kamen Rider](https://www.penguinrandomhouse.com/books/867907/tojima-wants-to-be-a-kamen-rider-vol3-by-written-by-yokusaru-shibata/9781806185085 "Titan Comics")|3|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jun 15|[Welcome to Demon School! Iruma-kun](https://www.penguinrandomhouse.com/books/840433/welcome-to-demon-school-iruma-kun-26-by-osamu-nishi/9781647296674 "Kodansha")|26|Kodansha|🖥️📖|
 |Jun 15|[Where Pigs Fly](https://www.penguinrandomhouse.com/books/837116/where-pigs-fly-by-marie-millotte/9781427889690 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
 |Jun 15|[Witch Hat Atelier](https://www.penguinrandomhouse.com/books/845129/witch-hat-atelier-16-by-kamome-shirahama/9798900741413 "Kodansha")|16|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 22|[All Eyes on Nekoyashiki-kun! Notice Me, Not My Characters](https://yenpress.com/titles/9781718335660-all-eyes-on-nekoyashiki-kun-notice-me-not-my-characters-volume-3 "J-Novel Club")|3|J-Novel Club|<span class="hidden">🖥️</span>📖|
+|Jun 22|[Battlefront of the Great Powers](https://yenpress.com/titles/9798855428582-battlefront-of-the-great-powers-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
+|Jun 22|[Battle Royale Deluxe Edition](https://yenpress.com/titles/9798855431506-battle-royale-deluxe-edition-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
+|Jun 22|[Black Butler](https://yenpress.com/titles/9798855455335-black-butler-vol-36 "Yen Press")|36|Yen Press|🖥️📖|
+|Jun 22|[Black Summoner](https://yenpress.com/titles/9798855450415-black-summoner-vol-10-manga "J-Novel Club")|10|J-Novel Club|<span class="hidden">🖥️</span>📖|
+|Jun 22|[Bocchi the Rock! Comic Anthology](https://yenpress.com/titles/9798855428179-bocchi-the-rock-comic-anthology-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Dara-san of Reiwa](https://yenpress.com/titles/9798855425208-dara-san-of-reiwa-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Days with My Stepsister](https://yenpress.com/titles/9798855455083-days-with-my-stepsister-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Jun 22|[Eko Eko Azarak Reborn](https://www.penguinrandomhouse.com/books/867924/eko-eko-azarak-reborn-vol4-by-written-by-yamada-jta/9781787747067 "Titan Comics")|4|Titan Comics|<span class="hidden">🖥️</span>📖|
+|Jun 22|[Gals Can't Be Kind to Otaku?!](https://yenpress.com/titles/9798855422931-gals-can-t-be-kind-to-otaku-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Jun 22|[Gazing at the Star Next Door](https://www.penguinrandomhouse.com/books/863125/gazing-at-the-star-next-door-10-by-ammitsu/9798900743400 "Kodansha")|10|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jun 22|[hololive: Advent VS Justice: The Comic](https://www.penguinrandomhouse.com/books/843440/hololive-advent-vs-justice-the-comic-volume-1-by-hololive/9781427891112 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
+|Jun 22|[How to Keep a Human](https://yenpress.com/titles/9798855425413-how-to-keep-a-human-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Jun 22|[In Another World, My Sister Stole My Name](https://yenpress.com/titles/9798855453164-in-another-world-my-sister-stole-my-name-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Is It Wrong to Try to Pick Up Girls in a Dungeon? II](https://yenpress.com/titles/9798855453324-is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-ii-vol-7-manga "Yen Press")|7|Yen Press|🖥️📖|
+|Jun 22|[JUDGE Ultimate Verdict Edition](https://yenpress.com/titles/9798855431599-judge-ultimate-verdict-edition-vol-2 "Yen Press")|2|Yen Press|<span class="hidden">🖥️</span>📖|
+|Jun 22|[Keyaki Shopping District's Sakura Bathhouse](https://yenpress.com/titles/9798855450699-keyaki-shopping-district-s-sakura-bathhouse-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Jun 22|[Kilala Princess: The Royal Edition](https://www.penguinrandomhouse.com/books/860462/kilala-princess-the-royal-edition-by-nao-kodaka/9781427890702 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
+|Jun 22|[Konosuba: God's Blessing on This Wonderful World!](https://yenpress.com/titles/9798855448559-konosuba-god-s-blessing-on-this-wonderful-world-vol-22-manga "Yen Press")|22|Yen Press|🖥️📖|
+|Jun 22|[Kunon the Sorcerer Can See](https://yenpress.com/titles/9798855439397-kunon-the-sorcerer-can-see-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
+|Jun 22|[Let This Grieving Soul Retire](https://yenpress.com/titles/9798855450439-let-this-grieving-soul-retire-vol-12-manga "Yen Press")|12|Yen Press|🖥️📖|
+|Jun 22|[Mad Miniscape](https://yenpress.com/titles/9798855438437-mad-miniscape-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
+|Jun 22|[Maiden of the Needle](https://yenpress.com/titles/9798855452556-maiden-of-the-needle-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Jun 22|[Medaka Kuroiwa is Impervious to My Charms](https://www.penguinrandomhouse.com/books/840442/medaka-kuroiwa-is-impervious-to-my-charms-18-by-ran-kuze/9781647296896 "Kodansha")|18|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 22|[Meiji-Era Master-and-Servant Tungsten](https://yenpress.com/titles/9798855436501-meiji-era-master-and-servant-tungsten-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Jun 22|[Minato's Laundromat](https://yenpress.com/titles/9798855453188-minato-s-laundromat-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
+|Jun 22|[My Super-Cute Black Mage!](https://yenpress.com/titles/9798855418019-my-super-cute-black-mage-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
 |Jun 22|[Nezumi's First Love](https://www.penguinrandomhouse.com/books/840443/nezumis-first-love-9-by-riku-oseto/9781647296957 "Kodansha")|9|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 22|[Neighborhood Craftsmen: Stories from Kanda's Gokura-chou](https://yenpress.com/titles/9798855452679-neighborhood-craftsmen-stories-from-kanda-s-gokura-chou-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Jun 22|[No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!](https://yenpress.com/titles/9798855448320-no-matter-how-i-look-at-it-it-s-you-guys-fault-i-m-not-popular-vol-28 "Yen Press")|28|Yen Press|🖥️📖|
+|Jun 22|[Please Put Them On, Takamine-san](https://yenpress.com/titles/9798855449945-please-put-them-on-takamine-san-vol-11 "Yen Press")|11|Yen Press|🖥️📖|
+|Jun 22|[Reincarnation Coliseum](https://yenpress.com/titles/9798855438635-reincarnation-coliseum-vol-5-manga "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Sasaki and Miyano](https://yenpress.com/titles/9798855449037-sasaki-and-miyano-vol-11 "Yen Press")|11|Yen Press|🖥️📖|
+|Jun 22|[Scenes from Awajima](https://yenpress.com/titles/9798855428964-scenes-from-awajima-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
+|Jun 22|[Shadows House](https://yenpress.com/titles/9798855403534-shadows-house-vol-13 "Yen Press")|13|Yen Press|🖥️📖|
+|Jun 22|[She Loves to Cook, and She Loves to Eat](https://yenpress.com/titles/9798855452655-she-loves-to-cook-and-she-loves-to-eat-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
+|Jun 22|[Slasher Maidens](https://yenpress.com/titles/9798855451122-slasher-maidens-vol-15 "Yen Press")|15|Yen Press|🖥️📖|
+|Jun 22|[So I'm a Spider, So What?](https://yenpress.com/titles/9798855455120-so-i-m-a-spider-so-what-vol-16-manga "Yen Press")|16|Yen Press|🖥️📖|
+|Jun 22|[Spice and Wolf Diner: Gourmet Exploration](https://yenpress.com/titles/9798855441338-spice-and-wolf-diner-gourmet-exploration "Yen Press")|1|Yen Press|🖥️📖|
+|Jun 22|[The Alchemist Who Survived Now Dreams of a Quiet City Life II](https://yenpress.com/titles/9798855453713-the-alchemist-who-survived-now-dreams-of-a-quiet-city-life-ii-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
 |Jun 22|[The Broken Ring](https://www.penguinrandomhouse.com/books/828853/the-broken-ring-volume-4-by-art-by-cheong-gwa-adapted-by-chokam-original-story-by-chacha-kim/9798217374519 "Inklore")|4|Inklore|🖥️📖|
-|Jun 22|[The Fragrant Flower Blooms with Dignity](https://www.penguinrandomhouse.com/books/824180/the-fragrant-flower-blooms-with-dignity-19-by-saka-mikami/9798888778913 "Kodansha")|19|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 22|[The Fiancee Chosen by the Ring](https://yenpress.com/titles/9798855453201-the-fiancee-chosen-by-the-ring-vol-8 "Yen Press")|8|Yen Press|🖥️📖|
+|Jun 22|[The Fragrant Flower Blooms With Dignity](https://www.penguinrandomhouse.com/books/824180/the-fragrant-flower-blooms-with-dignity-19-by-saka-mikami/9798888778913 "Kodansha")|19|Kodansha|<span class="hidden">🖥️</span>📖|
+|Jun 22|[The Frontier Lord Begins with Zero Subjects: Tales of Blue Dias and the Onikin Alna](https://yenpress.com/titles/9781718397453-the-frontier-lord-begins-with-zero-subjects-tales-of-blue-dias-and-the-onikin-alna-volume-6-manga "J-Novel Club")|6|J-Novel Club|<span class="hidden">🖥️</span>📖|
+|Jun 22|[The Heir to Amagiri Exorcisms](https://yenpress.com/titles/9798855440904-the-heir-to-amagiri-exorcisms-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|Jun 22|[The Holy Grail of Eris](https://yenpress.com/titles/9798855440249-the-holy-grail-of-eris-vol-13-manga "Yen Press")|13|Yen Press|🖥️📖|
+|Jun 22|[The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat](https://yenpress.com/titles/9798855451146-the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
+|Jun 22|[Tougen Anki: Legend of the Cursed Blood](https://yenpress.com/titles/9798855400038-tougen-anki-legend-of-the-cursed-blood-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Jun 22|[Tsuyoshi: The One Who No One Can Win Against) (3-in-1 Edition)](https://www.penguinrandomhouse.com/books/864651/tsuyoshi-the-one-who-no-one-can-win-against-3-in-1-edition-vol1-by-written-by-kyosuke-maruyama/9781806188635 "Titan Comics")|1|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jun 29|[Blue Lock Omnibus](https://www.penguinrandomhouse.com/books/817259/blue-lock-omnibus-9-vol-25-27-by-story-by-muneyuki-kaneshiro-art-by-yusuke-nomura/9798888778296 "Kodansha")|9|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jun 29|[Disney Manga: Stitch!](https://www.penguinrandomhouse.com/books/837130/disney-manga-stitch-volume-2-full-color-edition-by-yumi-tsukurino/9781427889744 "TOKYOPOP")|2.2|TOKYOPOP|🖥️📖|
