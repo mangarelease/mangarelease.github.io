@@ -1136,6 +1136,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Jun 22|[Black Butler](https://yenpress.com/titles/9798855455335-black-butler-vol-36 "Yen Press")|36|Yen Press|🖥️📖|
 |Jun 22|[Black Summoner](https://yenpress.com/titles/9798855450415-black-summoner-vol-10-manga "J-Novel Club")|10|J-Novel Club|<span class="hidden">🖥️</span>📖|
 |Jun 22|[Bocchi the Rock! Comic Anthology](https://yenpress.com/titles/9798855428179-bocchi-the-rock-comic-anthology-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Buying a Classmate Once a Week](https://yenpress.com/titles/9798855450378-buying-a-classmate-once-a-week-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[Dara-san of Reiwa](https://yenpress.com/titles/9798855425208-dara-san-of-reiwa-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
 |Jun 22|[Days with My Stepsister](https://yenpress.com/titles/9798855455083-days-with-my-stepsister-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Jun 22|[Eko Eko Azarak Reborn](https://www.penguinrandomhouse.com/books/867924/eko-eko-azarak-reborn-vol4-by-written-by-yamada-jta/9781787747067 "Titan Comics")|4|Titan Comics|<span class="hidden">🖥️</span>📖|
@@ -1176,6 +1177,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Jun 22|[The Frontier Lord Begins with Zero Subjects: Tales of Blue Dias and the Onikin Alna](https://yenpress.com/titles/9781718397453-the-frontier-lord-begins-with-zero-subjects-tales-of-blue-dias-and-the-onikin-alna-volume-6-manga "J-Novel Club")|6|J-Novel Club|<span class="hidden">🖥️</span>📖|
 |Jun 22|[The Heir to Amagiri Exorcisms](https://yenpress.com/titles/9798855440904-the-heir-to-amagiri-exorcisms-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The Holy Grail of Eris](https://yenpress.com/titles/9798855440249-the-holy-grail-of-eris-vol-13-manga "Yen Press")|13|Yen Press|🖥️📖|
+|Jun 22|[The View at 133 Centimeters](https://yenpress.com/titles/9798855438796-the-view-at-133-centimeters-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat](https://yenpress.com/titles/9798855451146-the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
 |Jun 22|[Tougen Anki: Legend of the Cursed Blood](https://yenpress.com/titles/9798855400038-tougen-anki-legend-of-the-cursed-blood-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Jun 22|[Tsuyoshi: The One Who No One Can Win Against) (3-in-1 Edition)](https://www.penguinrandomhouse.com/books/864651/tsuyoshi-the-one-who-no-one-can-win-against-3-in-1-edition-vol1-by-written-by-kyosuke-maruyama/9781806188635 "Titan Comics")|1|Titan Comics|<span class="hidden">🖥️</span>📖|

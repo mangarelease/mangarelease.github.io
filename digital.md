@@ -558,6 +558,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Jun 22|[Battle Royale Deluxe Edition](https://yenpress.com/titles/9798855431506-battle-royale-deluxe-edition-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Jun 22|[Black Butler](https://yenpress.com/titles/9798855455335-black-butler-vol-36 "Yen Press")|36|Yen Press|🖥️📖|
 |Jun 22|[Bocchi the Rock! Comic Anthology](https://yenpress.com/titles/9798855428179-bocchi-the-rock-comic-anthology-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
+|Jun 22|[Buying a Classmate Once a Week](https://yenpress.com/titles/9798855450378-buying-a-classmate-once-a-week-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[Dara-san of Reiwa](https://yenpress.com/titles/9798855425208-dara-san-of-reiwa-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
 |Jun 22|[Days with My Stepsister](https://yenpress.com/titles/9798855455083-days-with-my-stepsister-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Jun 22|[Gals Can't Be Kind to Otaku?!](https://yenpress.com/titles/9798855422931-gals-can-t-be-kind-to-otaku-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
@@ -589,6 +590,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Jun 22|[The Fiancee Chosen by the Ring](https://yenpress.com/titles/9798855453201-the-fiancee-chosen-by-the-ring-vol-8 "Yen Press")|8|Yen Press|🖥️📖|
 |Jun 22|[The Heir to Amagiri Exorcisms](https://yenpress.com/titles/9798855440904-the-heir-to-amagiri-exorcisms-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The Holy Grail of Eris](https://yenpress.com/titles/9798855440249-the-holy-grail-of-eris-vol-13-manga "Yen Press")|13|Yen Press|🖥️📖|
+|Jun 22|[The View at 133 Centimeters](https://yenpress.com/titles/9798855438796-the-view-at-133-centimeters-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat](https://yenpress.com/titles/9798855451146-the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
 |Jun 22|[Tougen Anki: Legend of the Cursed Blood](https://yenpress.com/titles/9798855400038-tougen-anki-legend-of-the-cursed-blood-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Jun 29|[Disney Manga: Stitch!](https://www.penguinrandomhouse.com/books/837130/disney-manga-stitch-volume-2-full-color-edition-by-yumi-tsukurino/9781427889744 "TOKYOPOP")|2.2|TOKYOPOP|🖥️📖|
