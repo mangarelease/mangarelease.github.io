@@ -379,7 +379,6 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Jan 19|[Yona of the Dawn (3-in-1 Edition)](https://www.viz.com/manga-books/manga/yona-of-the-dawn-3-in-1-edition-volume-2-0/product/9160/paperback "VIZ Media")|2|VIZ Media|<span class="hidden">🖥️</span>📖|
 |Jan 26|[A Cave King's Road to Paradise: Climbing to the Top with My Almighty Mining Skills!](https://yenpress.com/titles/9781718335516-a-cave-king-s-road-to-paradise-climbing-to-the-top-with-my-almighty-mining-skills-volume-1-manga "J-Novel Club")|1|J-Novel Club|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Alya Sometimes Hides Her Feelings in Russian](https://yenpress.com/titles/9798855424874-alya-sometimes-hides-her-feelings-in-russian-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
-|Jan 26|[A Misanthrope Teaches a Class for Demi-Humans](https://yenpress.com/titles/9798855438611-a-misanthrope-teaches-a-class-for-demi-humans-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
 |Jan 26|[Animan](https://yenpress.com/titles/9798855439588-animan-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
 |Jan 26|[Bad Girl](https://yenpress.com/titles/9798855417593-bad-girl-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
 |Jan 26|[Be My Worst Nightmare!](https://yenpress.com/titles/9781975397623-be-my-worst-nightmare-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
@@ -396,7 +395,6 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Jan 26|[ELDEN RING: Become Lord](https://yenpress.com/titles/9798855448030-elden-ring-become-lord-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 26|[Fate Rewinder: All Great Achievements Require Time](https://yenpress.com/titles/9798855440423-fate-rewinder-all-great-achievements-require-time-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Jan 26|[From Villainess to Healer: I Know the Cheat to Change My Fate](https://yenpress.com/titles/9781718333635-from-villainess-to-healer-i-know-the-cheat-to-change-my-fate-volume-2-manga "J-Novel Club")|2|J-Novel Club|<span class="hidden">🖥️</span>📖|
-|Jan 26|[Game of Familia](https://yenpress.com/titles/9798855403879-game-of-familia-vol-10 "Yen Press")|10|Yen Press|🖥️📖|
 |Jan 26|[Harem Camp!](https://sevenseasentertainment.com/books/harem-camp-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Hell Is Dark with No Flowers](https://yenpress.com/titles/9781975370459-hell-is-dark-with-no-flowers-vol-5-manga "Yen Press")|5|Yen Press|🖥️📖|
 |Jan 26|[If It's You, I Might Try Falling in Love](https://yenpress.com/titles/9798855405071-if-it-s-you-i-might-try-falling-in-love-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
@@ -422,7 +420,6 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Jan 26|[Rent-A-Girlfriend](https://www.penguinrandomhouse.com/books/808562/rent-a-girlfriend-40-by-reiji-miyajima/9798888776827 "Kodansha")|40|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Sharkmaid of the Shore](https://yenpress.com/titles/9798855438017-sharkmaid-of-the-shore-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 26|[Snowmelt and Agapanthus](https://yenpress.com/titles/9798855438055-snowmelt-and-agapanthus-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
-|Jan 26|[Spy Classroom 4th Period: Bonfire](https://yenpress.com/titles/9798855430554-spy-classroom-4th-period-bonfire-vol-2-manga "Yen Press")|2|Yen Press|<span class="hidden">🖥️</span>📖|
 |Jan 26|[Takane-san and Arashi-chan](https://yenpress.com/titles/9798855431926-takane-san-and-arashi-chan-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 26|[Tengen Hero Wars](https://www.penguinrandomhouse.com/books/841971/tengen-hero-wars-vol4-by-written-by-yasu-hiromoto/9781806184965 "Titan Comics")|4|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jan 26|[That's Not Love](https://www.penguinrandomhouse.com/books/813101/thats-not-love-5-by-peko-watanabe/9798888777565 "Kodansha")|5|Kodansha|<span class="hidden">🖥️</span>📖|
@@ -455,6 +452,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |Feb 02|[100 Ghost Stories That Will Lead to My Own Death](https://sevenseasentertainment.com/books/100-ghost-stories-that-will-lead-to-my-own-death-vol-7/ "Seven Seas Entertainment")|7|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
+|Feb 02|[A Misanthrope Teaches a Class for Demi-Humans](https://yenpress.com/titles/9798855438611-a-misanthrope-teaches-a-class-for-demi-humans-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
 |Feb 02|[Black Jack](https://www.penguinrandomhouse.com/books/834123/black-jack-deluxe-edition-3-by-osamu-tezuka/9781647296179 "Kodansha")|3|Kodansha|<span class="hidden">🖥️</span>📖|
 |Feb 02|[Blue Box](https://www.viz.com/manga-books/manga/blue-box-volume-23-0/product/9172/paperback "VIZ Media")|23|VIZ Media|🖥️📖|
 |Feb 02|[Chainsaw Man](https://www.viz.com/manga-books/manga/chainsaw-man-volume-23-0/product/9173/paperback "VIZ Media")|23|VIZ Media|🖥️📖|
@@ -463,6 +461,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Feb 02|[Daydream Darling](https://www.viz.com/manga-books/manga/daydream-darling-volume-3-0/product/9177/paperback "VIZ Media")|3|VIZ Media|🖥️📖|
 |Feb 02|[Draw This, Then Die!](https://sevenseasentertainment.com/books/draw-this-then-die-vol-3/ "Seven Seas Entertainment")|3|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Feb 02|[Free Life Fantasy Online: Immortal Princess](https://sevenseasentertainment.com/books/free-life-fantasy-online-immortal-princess-manga-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
+|Feb 02|[Game of Familia](https://yenpress.com/titles/9798855403879-game-of-familia-vol-10 "Yen Press")|10|Yen Press|🖥️📖|
 |Feb 02|[Girl Meets Rock!](https://sevenseasentertainment.com/books/girl-meets-rock-vol-3/ "Seven Seas Entertainment")|3|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Feb 02|[GremoryLand](https://www.penguinrandomhouse.com/books/827225/gremoryland-vol-2-by-a-rasen/9781834110165 "WEBTOON Unscrolled")|2|WEBTOON Unscrolled|<span class="hidden">🖥️</span>📖|
 |Feb 02|[Her Tale of Shim Chong](https://www.penguinrandomhouse.com/books/803473/her-tale-of-shim-chong-volume-1-by-story-by-seri-art-by-biwan/9798217093540 "Inklore")|1|Inklore|🖥️📖|
@@ -479,6 +478,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Feb 02|[Nono's Phantom Shop](https://sevenseasentertainment.com/books/nonos-phantom-shop-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Feb 02|[Only I Know the World Is Ending and Getting Killed by Rampaging Beasts Only Makes Me Stronger](https://sevenseasentertainment.com/books/only-i-know-the-world-is-ending-and-getting-killed-by-rampaging-beasts-only-makes-me-stronger-manga-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Feb 02|[Shinobi Undercover](https://www.viz.com/manga-books/manga/shinobi-undercover-volume-5-0/product/9193/paperback "VIZ Media")|5|VIZ Media|🖥️📖|
+|Feb 02|[Spy Classroom 4th Period: Bonfire](https://yenpress.com/titles/9798855430554-spy-classroom-4th-period-bonfire-vol-2-manga "Yen Press")|2|Yen Press|<span class="hidden">🖥️</span>📖|
 |Feb 02|[Sworn Brothers on the Farm](https://sevenseasentertainment.com/books/sworn-brothers-on-the-farm/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Feb 02|[Tamon's B-Side](https://www.viz.com/manga-books/manga/tamon-s-b-side-volume-13-0/product/9197/paperback "VIZ Media")|13|VIZ Media|🖥️📖|
 |Feb 02|[The Ayakashi Hunter's Tainted Bride](https://www.penguinrandomhouse.com/books/826306/the-ayakashi-hunters-tainted-bride-9-by-midori-yuma/9798888779057 "Kodansha")|9|Kodansha|<span class="hidden">🖥️</span>📖|
@@ -776,7 +776,6 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Mar 23|[Let's Make a Harem in a Zombie World!](https://sevenseasentertainment.com/books/lets-make-a-harem-in-a-zombie-world-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Mar 23|[Level Up with the Gods](https://yenpress.com/titles/9798855446272-level-up-with-the-gods-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Mar 23|[Lilies in Love for 101 Days](https://yenpress.com/titles/9798855433067-lilies-in-love-for-101-days "Yen Press")|1|Yen Press|🖥️📖|
-|Mar 23|[Lord Hades's Vernal Honeymoon](https://yenpress.com/titles/9798855435733-lord-hades-s-vernal-honeymoon "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 23|[Lycoris Recoil](https://yenpress.com/titles/9798855428742-lycoris-recoil-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Mar 23|[Magical Karina](https://www.penguinrandomhouse.com/books/845090/magical-karina-2-by-coyuri-tono/9798900741130 "Kodansha")|2|Kodansha|<span class="hidden">🖥️</span>📖|
 |Mar 23|[Mint Chocolate](https://yenpress.com/titles/9798855445480-mint-chocolate-vol-14 "Yen Press")|14|Yen Press|🖥️📖|
@@ -1051,6 +1050,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |May 25|[It's a Little Late, but I've Fallen in Love with My Childhood Friend](https://yenpress.com/titles/9798855440768-it-s-a-little-late-but-i-ve-fallen-in-love-with-my-childhood-friend-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[I Want to Be a Receptionist in This Magical World](https://yenpress.com/titles/9798855455922-i-want-to-be-a-receptionist-in-this-magical-world-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
 |May 25|[Let Me Listen to Your Heartbeat](https://yenpress.com/titles/9798855442328-let-me-listen-to-your-heartbeat-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|May 25|[Lord Hades's Vernal Honeymoon](https://yenpress.com/titles/9798855435733-lord-hades-s-vernal-honeymoon "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[Magia Record: Puella Magi Madoka Magica Side Story](https://yenpress.com/titles/9798855444223-magia-record-puella-magi-madoka-magica-side-story-vol-9 "Yen Press")|9|Yen Press|🖥️📖|
 |May 25|[Mayfly Island](https://www.penguinrandomhouse.com/books/843426/mayfly-island-volume-1-by-evergreen-yeh/9781427890351 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
 |May 25|[Megarosalia](https://yenpress.com/titles/9798855436563-megarosalia-vol-1 "Yen Press")|1|Yen Press|🖥️📖|

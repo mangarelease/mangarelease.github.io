@@ -173,7 +173,6 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Jan 19|[Tomb Raider King](https://yenpress.com/titles/9798400906664-tomb-raider-king-vol-17 "Ize Press")|17|Ize Press|🖥️📖|
 |Jan 19|[Witching Hour](https://www.viz.com/manga-books/manga/witching-hour-volume-2-0/product/9159/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
 |Jan 26|[Alya Sometimes Hides Her Feelings in Russian](https://yenpress.com/titles/9798855424874-alya-sometimes-hides-her-feelings-in-russian-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
-|Jan 26|[A Misanthrope Teaches a Class for Demi-Humans](https://yenpress.com/titles/9798855438611-a-misanthrope-teaches-a-class-for-demi-humans-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
 |Jan 26|[Animan](https://yenpress.com/titles/9798855439588-animan-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
 |Jan 26|[Bad Girl](https://yenpress.com/titles/9798855417593-bad-girl-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
 |Jan 26|[Be My Worst Nightmare!](https://yenpress.com/titles/9781975397623-be-my-worst-nightmare-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
@@ -186,7 +185,6 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Jan 26|[Disenchantment Camera](https://yenpress.com/titles/9798855436464-disenchantment-camera "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 26|[ELDEN RING: Become Lord](https://yenpress.com/titles/9798855448030-elden-ring-become-lord-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 26|[Fate Rewinder: All Great Achievements Require Time](https://yenpress.com/titles/9798855440423-fate-rewinder-all-great-achievements-require-time-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
-|Jan 26|[Game of Familia](https://yenpress.com/titles/9798855403879-game-of-familia-vol-10 "Yen Press")|10|Yen Press|🖥️📖|
 |Jan 26|[Hell Is Dark with No Flowers](https://yenpress.com/titles/9781975370459-hell-is-dark-with-no-flowers-vol-5-manga "Yen Press")|5|Yen Press|🖥️📖|
 |Jan 26|[If It's You, I Might Try Falling in Love](https://yenpress.com/titles/9798855405071-if-it-s-you-i-might-try-falling-in-love-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Jan 26|[Imitation](https://yenpress.com/titles/9798855412826-imitation-vol-10 "Yen Press")|10|Yen Press|🖥️📖|
@@ -223,10 +221,12 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
+|Feb 02|[A Misanthrope Teaches a Class for Demi-Humans](https://yenpress.com/titles/9798855438611-a-misanthrope-teaches-a-class-for-demi-humans-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
 |Feb 02|[Blue Box](https://www.viz.com/manga-books/manga/blue-box-volume-23-0/product/9172/paperback "VIZ Media")|23|VIZ Media|🖥️📖|
 |Feb 02|[Chainsaw Man](https://www.viz.com/manga-books/manga/chainsaw-man-volume-23-0/product/9173/paperback "VIZ Media")|23|VIZ Media|🖥️📖|
 |Feb 02|[Colette Decides to Die](https://www.viz.com/manga-books/manga/colette-decides-to-die-volume-10-0/product/9171/paperback "VIZ Media")|10|VIZ Media|🖥️📖|
 |Feb 02|[Daydream Darling](https://www.viz.com/manga-books/manga/daydream-darling-volume-3-0/product/9177/paperback "VIZ Media")|3|VIZ Media|🖥️📖|
+|Feb 02|[Game of Familia](https://yenpress.com/titles/9798855403879-game-of-familia-vol-10 "Yen Press")|10|Yen Press|🖥️📖|
 |Feb 02|[Her Tale of Shim Chong](https://www.penguinrandomhouse.com/books/803473/her-tale-of-shim-chong-volume-1-by-story-by-seri-art-by-biwan/9798217093540 "Inklore")|1|Inklore|🖥️📖|
 |Feb 02|[Ichi the Witch](https://www.viz.com/manga-books/manga/ichi-the-witch-volume-7-0/product/9182/paperback "VIZ Media")|7|VIZ Media|🖥️📖|
 |Feb 02|[Kagurabachi](https://www.viz.com/manga-books/manga/kagurabachi-volume-10-0/product/9179/paperback "VIZ Media")|10|VIZ Media|🖥️📖|
@@ -387,7 +387,6 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Mar 23|[Let's Go Nirvana!](https://yenpress.com/titles/9798855447002-let-s-go-nirvana-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Mar 23|[Level Up with the Gods](https://yenpress.com/titles/9798855446272-level-up-with-the-gods-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Mar 23|[Lilies in Love for 101 Days](https://yenpress.com/titles/9798855433067-lilies-in-love-for-101-days "Yen Press")|1|Yen Press|🖥️📖|
-|Mar 23|[Lord Hades's Vernal Honeymoon](https://yenpress.com/titles/9798855435733-lord-hades-s-vernal-honeymoon "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 23|[Lycoris Recoil](https://yenpress.com/titles/9798855428742-lycoris-recoil-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Mar 23|[Mint Chocolate](https://yenpress.com/titles/9798855445480-mint-chocolate-vol-14 "Yen Press")|14|Yen Press|🖥️📖|
 |Mar 23|[Monster of Absolute Evil](https://yenpress.com/titles/9798855437232-monster-of-absolute-evil-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
@@ -518,6 +517,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |May 25|[It's a Little Late, but I've Fallen in Love with My Childhood Friend](https://yenpress.com/titles/9798855440768-it-s-a-little-late-but-i-ve-fallen-in-love-with-my-childhood-friend-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[I Want to Be a Receptionist in This Magical World](https://yenpress.com/titles/9798855455922-i-want-to-be-a-receptionist-in-this-magical-world-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
 |May 25|[Let Me Listen to Your Heartbeat](https://yenpress.com/titles/9798855442328-let-me-listen-to-your-heartbeat-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|May 25|[Lord Hades's Vernal Honeymoon](https://yenpress.com/titles/9798855435733-lord-hades-s-vernal-honeymoon "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[Magia Record: Puella Magi Madoka Magica Side Story](https://yenpress.com/titles/9798855444223-magia-record-puella-magi-madoka-magica-side-story-vol-9 "Yen Press")|9|Yen Press|🖥️📖|
 |May 25|[Megarosalia](https://yenpress.com/titles/9798855436563-megarosalia-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 25|[Psyche, Dancing in the Storm](https://yenpress.com/titles/9798855440140-psyche-dancing-in-the-storm-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
