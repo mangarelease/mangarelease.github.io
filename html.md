@@ -372,7 +372,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Jan 19|[The World After the Fall](https://yenpress.com/titles/9798400906749-the-world-after-the-fall-vol-16 "Ize Press")|16|Ize Press|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Tomb Raider King](https://yenpress.com/titles/9798400906664-tomb-raider-king-vol-17 "Ize Press")|17|Ize Press|🖥️📖|
 |Jan 19|[Tonight, I Have a Date with a Serial Killer](https://sevenseasentertainment.com/books/tonight-i-have-a-date-with-a-serial-killer-vol-3/ "Seven Seas Entertainment")|3|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
-|Jan 19|[Vagabond Definitive Edition](https://www.viz.com/manga-books/manga/vagabond-definitive-edition-volume-8-0/product/9156/hardcover "VIZ Media")|8|VIZ Media|<span class="hidden">🖥️</span>📖|
+|Jan 19|[Vagabond Definitive Edition](https://www.viz.com/manga-books/manga/vagabond-definitive-edition-volume-8-0/product/9156/hardcover "VIZ Media")|8.1|VIZ Media|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Virgin Ventures: The Hilarious Hijinks of Erotic Amateurs](https://sevenseasentertainment.com/books/virgin-ventures-the-hilarious-hijinks-of-erotic-amateurs-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Jan 19|[WIND BREAKER](https://www.penguinrandomhouse.com/books/830907/wind-breaker-24-by-satoru-nii/9798888779842 "Kodansha")|24|Kodansha|<span class="hidden">🖥️</span>📖|
 |Jan 19|[Witching Hour](https://www.viz.com/manga-books/manga/witching-hour-volume-2-0/product/9159/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
@@ -843,39 +843,55 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |Apr 06|[Chibon Kaburi: The Masked God](https://www.penguinrandomhouse.com/books/860593/chibon-kaburi-the-masked-god-volume-2-by-tomo-kitaoka/9781427890504 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
+|Apr 06|[Dark Gathering](https://www.viz.com/manga-books/manga/dark-gathering-volume-19-0/product/9248/paperback "VIZ Media")|19|VIZ Media|🖥️📖|
+|Apr 06|[Dragon Quest: The Adventure of Dai](https://www.viz.com/manga-books/manga/dragon-quest-the-adventure-of-dai-volume-9-0/product/9250/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
 |Apr 06|[Drawn Deep](https://www.penguinrandomhouse.com/books/840459/drawn-deep-1-by-suji-hanabusa/9781647296131 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 06|[Firefly Wedding](https://www.viz.com/manga-books/manga/firefly-wedding-volume-10-0/product/9247/paperback "VIZ Media")|10|VIZ Media|🖥️📖|
 |Apr 06|[Gantz Deluxe Edition](https://www.darkhorse.com/books/3017-883/gantz-deluxe-edition-volume-1-hc/ "Dark Horse")|1|Dark Horse|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Heaven Official's Blessing (The Comic)](https://www.penguinrandomhouse.com/books/784698/heaven-officials-blessing-the-comic-volume-5-by-original-story-by-mo-xiang-tong-xiu-art-by-starember/9780593984482 "Inklore")|5|Inklore|🖥️📖|
 |Apr 06|[Hitorijime My Hero](https://www.penguinrandomhouse.com/books/845154/hitorijime-my-hero-17-by-memeco-arii/9798900741079 "Kodansha")|17|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 06|[Ichi the Witch](https://www.viz.com/manga-books/manga/ichi-the-witch-volume-8-0/product/9242/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
 |Apr 06|[IDOL x IDOL STORY!](https://sevenseasentertainment.com/books/idol-x-idol-story-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Apr 06|[I Swear I Won't Bother You Again!](https://sevenseasentertainment.com/books/i-swear-i-wont-bother-you-again-manga-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
+|Apr 06|[Jujutsu Kaisen Modulo](https://www.viz.com/manga-books/manga/jujutsu-kaisen-modulo-volume-2-0/product/9257/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
 |Apr 06|[LastBoss LoveDeath](https://www.penguinrandomhouse.com/books/856911/lastboss-lovedeath-by-written-by-yoshikazu-kuwajima/9781806184897 "Titan Comics")|1|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Lazy Girl Momogusa](https://sevenseasentertainment.com/books/lazy-girl-momogusa-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout](https://sevenseasentertainment.com/books/life-with-an-ordinary-guy-who-reincarnated-into-a-total-fantasy-knockout-vol-12/ "Seven Seas Entertainment")|12|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Love 4 a Walk](https://www.penguinrandomhouse.com/books/816155/love-4-a-walk-vol-3-by-nurina-sanguino/9781834110394 "WEBTOON Unscrolled")|3|WEBTOON Unscrolled|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Love Out on a Limb](https://www.penguinrandomhouse.com/books/830920/love-out-on-a-limb-7-by-yoko-nogiri/9798888779927 "Kodansha")|7|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 06|[Marriage Toxin](https://www.viz.com/manga-books/manga/marriage-toxin-volume-17-0/product/9260/paperback "VIZ Media")|17|VIZ Media|🖥️📖|
 |Apr 06|[My Noisy Roommate: The Roof Over My Head Comes With Monsters and a Hottie](https://www.penguinrandomhouse.com/books/845092/my-noisy-roommate-the-roof-over-my-head-comes-with-monsters-and-a-hottie-6-by-kaho-ozaki/9798900741147 "Kodansha")|6|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Nina the Starry Bride](https://www.penguinrandomhouse.com/books/859679/nina-the-starry-bride-19-by-rikachi/9798900742823 "Kodansha")|19|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 06|[One-Punch Man](https://www.viz.com/manga-books/manga/one-punch-man-volume-36-0/product/9259/paperback "VIZ Media")|36|VIZ Media|🖥️📖|
 |Apr 06|[On the Tenth Year, the Transferee Who Gave up Returning Finally Becomes the Protagonist](https://www.penguinrandomhouse.com/books/834029/on-the-tenth-year-the-transferee-who-gave-up-returning-finally-becomes-the-protagonist-vol1-by-written-by-hisume/9781787749177 "Titan Comics")|1|Titan Comics|<span class="hidden">🖥️</span>📖|
+|Apr 06|[Phantom Busters](https://www.viz.com/manga-books/manga/phantom-busters-volume-7-0/product/9255/paperback "VIZ Media")|7|VIZ Media|🖥️📖|
 |Apr 06|[Romelia War Chronicle: The Count's Daughter Rallies an Army in the Wake of Mankind's Victory](https://sevenseasentertainment.com/books/romelia-war-chronicle-the-counts-daughter-rallies-an-army-in-the-wake-of-mankinds-victory-manga-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Saint Seiya: Dark Wing](https://www.penguinrandomhouse.com/books/859451/saint-seiya-dark-wing-vol5-by-written-by-masami-kurumada/9781787747227 "Titan Comics")|5|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Senpai is an Otokonoko: My Crossdressing Classmate](https://www.penguinrandomhouse.com/books/787946/senpai-is-an-otokonoko-my-crossdressing-classmate-10-by-pom/9798888775431 "Kodansha")|10|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Shimazaki in the Land of Peace](https://www.penguinrandomhouse.com/books/840449/shimazaki-in-the-land-of-peace-11-by-gouten-hamada/9781647296636 "Kodansha")|11|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 06|[Shinobi Undercover](https://www.viz.com/manga-books/manga/shinobi-undercover-volume-6-0/product/9262/paperback "VIZ Media")|6|VIZ Media|🖥️📖|
 |Apr 06|[Shugo Chara! 20th Anniversary Edition](https://www.penguinrandomhouse.com/books/813113/shugo-chara-20th-anniversary-edition-5-by-peach-pit/9798888777084 "Kodansha")|5|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Star Catcher, vol. 1](https://www.penguinrandomhouse.com/books/833613/star-catcher-vol-1-by-ro-taniah/9781834110615 "WEBTOON Unscrolled")|1|WEBTOON Unscrolled|<span class="hidden">🖥️</span>📖|
 |Apr 06|[Subaru and Subaru](https://www.penguinrandomhouse.com/books/845134/subaru-and-subaru-1-by-shuichi-shigeno/9798900740614 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 06|[Super Psychic Policeman Chojo](https://www.viz.com/manga-books/manga/super-psychic-policeman-chojo-volume-8-0/product/9268/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
 |Apr 06|[That Time I Got Reincarnated as a Slime](https://www.penguinrandomhouse.com/books/845104/that-time-i-got-reincarnated-as-a-slime-31-by-story-by-fuse-art-by-taiki-kawakami-character-designs-by-mitz-vah/9798900741260 "Kodansha")|31|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 06|[The Bugle Call: Song of War](https://www.viz.com/manga-books/manga/bugle-call-song-of-war-volume-12-0/product/9261/paperback "VIZ Media")|12|VIZ Media|🖥️📖|
 |Apr 06|[The Cuckolding Wizard's Adventure](https://sevenseasentertainment.com/books/the-cuckolding-wizards-adventure-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
+|Apr 06|[The Exorcist and the Lovestruck Raven](https://www.viz.com/manga-books/manga/exorcist-and-the-lovestruck-raven-volume-1-0/product/9241/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
 |Apr 06|[The Seven Deadly Sins: Four Knights of the Apocalypse](https://www.penguinrandomhouse.com/books/845111/the-seven-deadly-sins-four-knights-of-the-apocalypse-25-by-nakaba-suzuki/9798900741338 "Kodansha")|25|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 06|[The Sky Is But One Roof of the World](https://www.darkhorse.com/books/3017-834/sky-is-but-one-roof-of-the-world-tpb/ "Dark Horse")|1|Dark Horse|<span class="hidden">🖥️</span>📖|
 |Apr 06|[What If My Human Didn't Come Home?](https://sevenseasentertainment.com/books/what-if-my-human-didnt-come-home/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Apr 13|[Animal Crossing: New Horizons](https://www.viz.com/manga-books/manga/animal-crossing-deserted-island-diary-vol-1-volume-12-0/product/9246/paperback "VIZ Media")|12|VIZ Media|🖥️📖|
+|Apr 13|[Ashe in Orbit](https://www.viz.com/manga-books/graphic-novel/ashe-in-orbit-volume-1-0/product/9275/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-palacios-paulina/9781427889553 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-paulina-palacios/9781427893949 "TOKYOPOP")|2.1|TOKYOPOP|🖥️<span class="hidden">📖</span>|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-paulina-palacios/9781427893956 "TOKYOPOP")|2.2|TOKYOPOP|🖥️<span class="hidden">📖</span>|
 |Apr 13|[At 25:00 in Akasaka](https://sevenseasentertainment.com/books/at-2500-in-akasaka-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Apr 13|[BABY.](https://www.penguinrandomhouse.com/books/859463/baby-vol3-by-written-by-chang-sheng/9781787748798 "Titan Comics")|3|Titan Comics|<span class="hidden">🖥️</span>📖|
+|Apr 13|[Beyblade X](https://www.viz.com/manga-books/manga/beyblade-x-volume-9-0/product/9251/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
 |Apr 13|[Bless](https://www.penguinrandomhouse.com/books/845142/bless-8-by-yukino-sonoyama/9798900740959 "Kodansha")|8|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 13|[Blue Lock](https://www.penguinrandomhouse.com/books/859704/blue-lock-39-by-story-by-muneyuki-kaneshiro-art-by-yusuke-nomura/9798900742519 "Kodansha")|39|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 13|[Case Closed](https://www.viz.com/manga-books/manga/case-closed-volume-102-0/product/9245/paperback "VIZ Media")|102|VIZ Media|🖥️📖|
 |Apr 13|[Disney Stitch!](https://www.penguinrandomhouse.com/books/803407/disney-stitch-volume-1-full-color-edition-by-yumi-tsukurino/9781427889737 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
 |Apr 13|[Drawing From Your Memory](https://www.penguinrandomhouse.com/books/808551/drawing-from-your-memory-5-by-shiki-kawabata/9798888776933 "Kodansha")|5|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 13|[Fall in Love, You False Angels](https://www.penguinrandomhouse.com/books/845149/fall-in-love-you-false-angels-6-by-coco-uzuki/9798900741024 "Kodansha")|6|Kodansha|<span class="hidden">🖥️</span>📖|
@@ -885,31 +901,48 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Apr 13|[Destroy All Humans. They Can't Be Regenerated. A Magic: The Gathering Manga V9](https://www.viz.com/manga-books/manga/destroy-all-humankind-they-can-t-be-regenerated-a-magic-the-gathering-manga-volume-9-0/product/9027/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
 |Apr 13|[Modern Villainess: It's Not Easy Building a Corporate Empire Before the Crash](https://www.penguinrandomhouse.com/books/841965/modern-villainess-its-not-easy-building-a-corporate-empire-before-the-crash-vol2-by-written-by-tofuro-futsukaichi/9781787749207 "Titan Comics")|2|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Apr 13|[My Husband is a Doomsday Weapon.](https://www.penguinrandomhouse.com/books/840441/my-husband-is-a-doomsday-weapon-2-by-yuki-amemiya/9781647296902 "Kodansha")|2|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 13|[Pokémon Adventures: Red and Blue, Deluxe Edition](https://www.viz.com/manga-books/manga/pokemon-adventures-red-and-blue-deluxe-edition-volume-2-0/product/9264/hardcover "VIZ Media")|2|VIZ Media|<span class="hidden">🖥️</span>📖|
 |Apr 13|[School for Wizards: Old Enough to Learn Magic](https://www.penguinrandomhouse.com/books/841867/school-for-wizards-old-enough-to-learn-magic-vol2-by-written-by-yuhi-ueno/9781787749269 "Titan Comics")|2|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Apr 13|[Specimen Raw Blue](https://www.penguinrandomhouse.com/books/833307/specimen-raw-blue-volume-1-by-chikage/9781427888488 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
+|Apr 13|[Splatoon 3: Splatlands](https://www.viz.com/manga-books/manga/splatoon-3-splatlands-volume-8-0/product/9273/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
 |Apr 13|[The Kingdoms of Ruin](https://sevenseasentertainment.com/books/the-kingdoms-of-ruin-vol-14/ "Seven Seas Entertainment")|14|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
+|Apr 13|[The Mortifying Ordeal of Being Seen](https://www.viz.com/manga-books/manga/mortifying-ordeal-of-being-seen-volume-5-0/product/9271/paperback "VIZ Media")|5|VIZ Media|🖥️📖|
 |Apr 13|[The POOL](https://www.penguinrandomhouse.com/books/781142/the-pool-by-gamon-sakurai/9781647294625 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 13|[Under the Oak Tree](https://www.penguinrandomhouse.com/books/826744/under-the-oak-tree-volume-4-the-comic-by-original-story-by-suji-kim-art-by-p-adapted-by-seomal/9798217301829 "Inklore")|4|Inklore|🖥️📖|
+|Apr 13|[Yaiba: Samurai Legend](https://www.viz.com/manga-books/manga/yaiba-volume-8-0/product/9267/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
 |Apr 20|[Ashita no Joe: Fighting for Tomorrow](https://www.penguinrandomhouse.com/books/861834/ashita-no-joe-fighting-for-tomorrow-8-by-chiba-tetsuya/9781647295196 "Kodansha")|8|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 20|[Choujin X](https://www.viz.com/manga-books/manga/choujin-x-volume-15-0/product/9249/paperback "VIZ Media")|15|VIZ Media|🖥️📖|
 |Apr 20|[Let's Go to Dinoland! – A Dinosaur Sanctuary Book](https://sevenseasentertainment.com/books/lets-go-to-dinoland-a-dinosaur-sanctuary-book/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
+|Apr 20|[#DRCL midnight children](https://www.viz.com/manga-books/manga/drcl-midnight-children-volume-7-0/product/9243/hardcover "VIZ Media")|6.2|VIZ Media|🖥️📖|
 |Apr 20|[Drifting Dragons](https://www.penguinrandomhouse.com/books/802038/drifting-dragons-19-by-taku-kuwabara/9798888776278 "Kodansha")|19|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 20|[Erin the Beast Player](https://www.penguinrandomhouse.com/books/840458/erin-the-beast-player-3-by-nahoko-uehashi/9781647296230 "Kodansha")|3|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 20|[High Elf with a Long Life](https://www.penguinrandomhouse.com/books/859465/high-elf-with-a-long-life-vol3-by-written-by-rarutori/9781787749108 "Titan Comics")|3|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Apr 20|[How I Met My Soulmate](https://www.penguinrandomhouse.com/books/845155/how-i-met-my-soulmate-8-by-anashin/9798900741086 "Kodansha")|8|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 20|[Kingdom](https://www.viz.com/manga-books/manga/kingdom-volume-18-0/product/9256/paperback "VIZ Media")|18|VIZ Media|🖥️📖|
 |Apr 20|[Legroom](https://yenpress.com/titles/9798400905780-legroom "Ize Press")|1|Ize Press|<span class="hidden">🖥️</span>📖|
+|Apr 20|[Magilumiere Magical Girls Inc.](https://www.viz.com/manga-books/manga/magilumiere-magical-girls-inc-volume-18-0/product/9253/paperback "VIZ Media")|18|VIZ Media|🖥️📖|
+|Apr 20|[Mission: Yozakura Family](https://www.viz.com/manga-books/manga/mission-yozakura-family-volume-28-0/product/9252/paperback "VIZ Media")|28|VIZ Media|🖥️📖|
+|Apr 20|[Moriarty the Patriot](https://www.viz.com/manga-books/manga/moriarty-the-patriot-volume-22-0/product/9258/paperback "VIZ Media")|22|VIZ Media|🖥️📖|
 |Apr 20|[Omniscient Reader's Viewpoint](https://yenpress.com/titles/9798400904455-omniscient-reader-s-viewpoint-vol-14 "Ize Press")|14|Ize Press|<span class="hidden">🖥️</span>📖|
 |Apr 20|[Philomel the Fake](https://yenpress.com/titles/9798400906947-philomel-the-fake-vol-2 "Ize Press")|2|Ize Press|<span class="hidden">🖥️</span>📖|
+|Apr 20|[Record of Ragnarok](https://www.viz.com/manga-books/manga/record-of-ragnarok-volume-22-0/product/9265/paperback "VIZ Media")|22|VIZ Media|🖥️📖|
+|Apr 20|[Sakamoto Days](https://www.viz.com/manga-books/manga/sakamoto-days-volume-26-0/product/9266/paperback "VIZ Media")|26|VIZ Media|🖥️📖|
 |Apr 20|[Sanda](https://www.penguinrandomhouse.com/books/859452/sanda-vol5-by-written-by-paru-itagaki/9781787747289 "Titan Comics")|5|Titan Comics|<span class="hidden">🖥️</span>📖|
+|Apr 20|[Sins](https://www.viz.com/manga-books/manga/sins/product/9239/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
+|Apr 20|[Snowball Earth](https://www.viz.com/manga-books/manga/snowball-earth-volume-11-0/product/9274/paperback "VIZ Media")|11|VIZ Media|🖥️📖|
 |Apr 20|[Solo Leveling](https://yenpress.com/titles/9798400906893-solo-leveling-vol-1-spanish-edition-comic "Ize Press")|1|Ize Press|🖥️📖|
 |Apr 20|[Tengen Hero Wars](https://www.penguinrandomhouse.com/books/841972/tengen-hero-wars-vol5-by-written-by-yasu-hiromoto/9781806184972 "Titan Comics")|5|Titan Comics|<span class="hidden">🖥️</span>📖|
+|Apr 20|[The Apothecary Diaries: Maomao's Notes on the Inner Palace](https://www.viz.com/manga-books/manga/apothecary-diaries-maomao-s-notes-on-the-inner-palace-volume-4-0/product/9269/paperback "VIZ Media")|4|VIZ Media|🖥️📖|
 |Apr 20|[The Fragrant Flower Blooms With Dignity](https://www.penguinrandomhouse.com/books/824209/the-fragrant-flower-blooms-with-dignity-18-by-saka-mikami/9798888778609 "Kodansha")|18|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 20|[The Rabbit Circle](https://www.penguinrandomhouse.com/books/856909/the-rabbit-circle-by-written-sanada-shiro/9781787749405 "Titan Comics")|1|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Apr 20|[The Remarried Empress](https://yenpress.com/titles/9798400906770-the-remarried-empress-vol-12 "Ize Press")|12|Ize Press|<span class="hidden">🖥️</span>📖|
 |Apr 20|[The Villainess Is a Marionette](https://yenpress.com/titles/9798400907920-the-villainess-is-a-marionette-vol-4 "Ize Press")|4|Ize Press|🖥️📖|
 |Apr 20|[The World After the Fall](https://yenpress.com/titles/9798400906756-the-world-after-the-fall-vol-17 "Ize Press")|17|Ize Press|<span class="hidden">🖥️</span>📖|
 |Apr 20|[Tomb Raider King](https://yenpress.com/titles/9798400906688-tomb-raider-king-vol-18 "Ize Press")|18|Ize Press|🖥️📖|
+|Apr 20|[Vagabond Definitive Edition](https://www.viz.com/manga-books/manga/vagabond-definitive-edition-volume-9-0/product/9272/hardcover "VIZ Media")|8.2|VIZ Media|<span class="hidden">🖥️</span>📖|
 |Apr 20|[Welcome to Demon School! Iruma-kun](https://www.penguinrandomhouse.com/books/840412/welcome-to-demon-school-iruma-kun-25-by-osamu-nishi/9781647296667 "Kodansha")|25|Kodansha|🖥️📖|
 |Apr 20|[Whale Star: The Gyeongseong Mermaid](https://yenpress.com/titles/9798400907791-whale-star-the-gyeongseong-mermaid-vol-1 "Ize Press")|1|Ize Press|<span class="hidden">🖥️</span>📖|
+|Apr 20|[Yona of the Dawn (3-in-1 Edition)](https://www.viz.com/manga-books/manga/yona-of-the-dawn-3-in-1-edition-volume-3-0/product/9270/paperback "VIZ Media")|3|VIZ Media|<span class="hidden">🖥️</span>📖|
 |Apr 27|[365 Days With the Yokai](https://www.penguinrandomhouse.com/books/833341/365-days-with-the-yokai-volume-1-by-kororiyo/9781427887368 "TOKYOPOP")|1|TOKYOPOP|<span class="hidden">🖥️</span>📖|
 |Apr 27|[About a Place in the Kinki Region](https://yenpress.com/titles/9798855425710-about-a-place-in-the-kinki-region-vol-1-manga "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[After Midnight Skin](https://yenpress.com/titles/9798855430684-after-midnight-skin-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
@@ -919,6 +952,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Apr 27|[April Showers Bring May Flowers](https://yenpress.com/titles/9798855412185-april-showers-bring-may-flowers-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
 |Apr 27|[Beatrice](https://yenpress.com/titles/9798855439823-beatrice-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Apr 27|[Blue Lock Omnibus](https://www.penguinrandomhouse.com/books/817260/blue-lock-omnibus-8-vol-22-24-by-story-by-muneyuki-kaneshiro-art-by-yusuke-nomura/9798888778289 "Kodansha")|8|Kodansha|<span class="hidden">🖥️</span>📖|
+|Apr 27|[Boy's Abyss](https://www.viz.com/manga-books/manga/boy-s-abyss-volume-17-0/product/9244/paperback "VIZ Media")|17|VIZ Media|🖥️📖|
 |Apr 27|[Champignon Witch](https://yenpress.com/titles/9798855429497-champignon-witch-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[Contract Sisters](https://yenpress.com/titles/9798855433807-contract-sisters-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Apr 27|[Cross-Dressing Villainess Cecilia Sylvie](https://yenpress.com/titles/9798855438352-cross-dressing-villainess-cecilia-sylvie-vol-8-manga "Yen Press")|8|Yen Press|🖥️📖|
@@ -941,6 +975,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Apr 27|[Is the Hot-Voiced Streamer Into Me?!](https://yenpress.com/titles/9798855429633-is-the-hot-voiced-streamer-into-me-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[Is the Order a Rabbit?](https://yenpress.com/titles/9798855405965-is-the-order-a-rabbit-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Apr 27|[Izumi and the Dragon Encyclopedia](https://yenpress.com/titles/9798855436440-izumi-and-the-dragon-encyclopedia-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Apr 27|[JoJo's Bizarre Adventure: Over Heaven](https://www.viz.com/manga-books/novel/jojo-s-bizarre-adventure-over-heaven/product/9254/hardcover "VIZ Media")|1|VIZ Media|🖥️📖|
 |Apr 27|[Kraken Mare](https://www.penguinrandomhouse.com/books/845133/kraken-mare-1-by-story-by-izu-art-by-hagane/9798900740607 "Kodansha")|1|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 27|[Li'l Miss Vampire Can't Suck Right](https://yenpress.com/titles/9798855409727-li-l-miss-vampire-can-t-suck-right-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Apr 27|[Lily: Lost and Found Again ~By the Sweet Lies and Love of a Nobleman Since Their First Night~](https://yenpress.com/titles/9798855437140-lily-lost-and-found-again-by-the-sweet-lies-and-love-of-a-nobleman-since-their-first-night-vol-1 "Yen Press")|1|Yen Press|<span class="hidden">🖥️</span>📖|
@@ -953,9 +988,11 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Apr 27|[My Yandere Girlfriend Hiding in the Dungeon Kills Me Over and Over Again](https://yenpress.com/titles/9798855440669-my-yandere-girlfriend-hiding-in-the-dungeon-kills-me-over-and-over-again-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[Nezumi's First Love](https://www.penguinrandomhouse.com/books/840438/nezumis-first-love-8-by-riku-oseto/9781647296933 "Kodansha")|8|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 27|[Please Look After the Dragon](https://yenpress.com/titles/9798855423808-please-look-after-the-dragon-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
+|Apr 27|[Real](https://www.viz.com/manga-books/manga/real-volume-17-0/product/9263/paperback "VIZ Media")|17|VIZ Media|🖥️📖|
 |Apr 27|[Rent-A-Girlfriend](https://www.penguinrandomhouse.com/books/824189/rent-a-girlfriend-42-by-reiji-miyajima/9798888779002 "Kodansha")|42|Kodansha|<span class="hidden">🖥️</span>📖|
 |Apr 27|[Secret: Homicide Edition](https://yenpress.com/titles/9798855431582-secret-homicide-edition "Yen Press")|1|Yen Press|<span class="hidden">🖥️</span>📖|
 |Apr 27|[Sister and Giant: A Young Lady Is Reborn in Another World](https://yenpress.com/titles/9798855439250-sister-and-giant-a-young-lady-is-reborn-in-another-world-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
+|Apr 27|[Slam Dunk Deluxe Edition](https://www.viz.com/manga-books/manga/slam-dunk-deluxe-edition-volume-1-0/product/9240/hardcover "VIZ Media")|1|VIZ Media|🖥️📖|
 |Apr 27|[So What's Wrong with Getting Reborn as a Goblin?](https://yenpress.com/titles/9798855422337-so-what-s-wrong-with-getting-reborn-as-a-goblin-vol-11 "Yen Press")|11|Yen Press|🖥️📖|
 |Apr 27|[Summer Boy Blues](https://yenpress.com/titles/9798855438956-summer-boy-blues "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[Sword Art Online Re:Aincrad](https://yenpress.com/titles/9798855438390-sword-art-online-revol-5-manga "Yen Press")|5|Yen Press|🖥️📖|

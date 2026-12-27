@@ -424,15 +424,45 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |Apr 06|[Chibon Kaburi: The Masked God](https://www.penguinrandomhouse.com/books/860593/chibon-kaburi-the-masked-god-volume-2-by-tomo-kitaoka/9781427890504 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
+|Apr 06|[Dark Gathering](https://www.viz.com/manga-books/manga/dark-gathering-volume-19-0/product/9248/paperback "VIZ Media")|19|VIZ Media|🖥️📖|
+|Apr 06|[Dragon Quest: The Adventure of Dai](https://www.viz.com/manga-books/manga/dragon-quest-the-adventure-of-dai-volume-9-0/product/9250/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
+|Apr 06|[Firefly Wedding](https://www.viz.com/manga-books/manga/firefly-wedding-volume-10-0/product/9247/paperback "VIZ Media")|10|VIZ Media|🖥️📖|
 |Apr 06|[Heaven Official's Blessing (The Comic)](https://www.penguinrandomhouse.com/books/784698/heaven-officials-blessing-the-comic-volume-5-by-original-story-by-mo-xiang-tong-xiu-art-by-starember/9780593984482 "Inklore")|5|Inklore|🖥️📖|
+|Apr 06|[Ichi the Witch](https://www.viz.com/manga-books/manga/ichi-the-witch-volume-8-0/product/9242/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
+|Apr 06|[Jujutsu Kaisen Modulo](https://www.viz.com/manga-books/manga/jujutsu-kaisen-modulo-volume-2-0/product/9257/paperback "VIZ Media")|2|VIZ Media|🖥️📖|
+|Apr 06|[Marriage Toxin](https://www.viz.com/manga-books/manga/marriage-toxin-volume-17-0/product/9260/paperback "VIZ Media")|17|VIZ Media|🖥️📖|
+|Apr 06|[One-Punch Man](https://www.viz.com/manga-books/manga/one-punch-man-volume-36-0/product/9259/paperback "VIZ Media")|36|VIZ Media|🖥️📖|
+|Apr 06|[Phantom Busters](https://www.viz.com/manga-books/manga/phantom-busters-volume-7-0/product/9255/paperback "VIZ Media")|7|VIZ Media|🖥️📖|
+|Apr 06|[Shinobi Undercover](https://www.viz.com/manga-books/manga/shinobi-undercover-volume-6-0/product/9262/paperback "VIZ Media")|6|VIZ Media|🖥️📖|
+|Apr 06|[Super Psychic Policeman Chojo](https://www.viz.com/manga-books/manga/super-psychic-policeman-chojo-volume-8-0/product/9268/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
+|Apr 06|[The Bugle Call: Song of War](https://www.viz.com/manga-books/manga/bugle-call-song-of-war-volume-12-0/product/9261/paperback "VIZ Media")|12|VIZ Media|🖥️📖|
+|Apr 06|[The Exorcist and the Lovestruck Raven](https://www.viz.com/manga-books/manga/exorcist-and-the-lovestruck-raven-volume-1-0/product/9241/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
 |Apr 06|[What If My Human Didn't Come Home?](https://sevenseasentertainment.com/books/what-if-my-human-didnt-come-home/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Apr 13|[Animal Crossing: New Horizons](https://www.viz.com/manga-books/manga/animal-crossing-deserted-island-diary-vol-1-volume-12-0/product/9246/paperback "VIZ Media")|12|VIZ Media|🖥️📖|
+|Apr 13|[Ashe in Orbit](https://www.viz.com/manga-books/graphic-novel/ashe-in-orbit-volume-1-0/product/9275/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-palacios-paulina/9781427889553 "TOKYOPOP")|2|TOKYOPOP|🖥️📖|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-paulina-palacios/9781427893949 "TOKYOPOP")|2.1|TOKYOPOP|🖥️<span class="hidden">📖</span>|
 |Apr 13|[As Yubooh Slumbers](https://www.penguinrandomhouse.com/books/837126/as-yubooh-slumbers-volume-2-by-paulina-palacios/9781427893956 "TOKYOPOP")|2.2|TOKYOPOP|🖥️<span class="hidden">📖</span>|
+|Apr 13|[Beyblade X](https://www.viz.com/manga-books/manga/beyblade-x-volume-9-0/product/9251/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
+|Apr 13|[Case Closed](https://www.viz.com/manga-books/manga/case-closed-volume-102-0/product/9245/paperback "VIZ Media")|102|VIZ Media|🖥️📖|
 |Apr 13|[Hate Me, but Let Me Stay – Manager and Otoha](https://sevenseasentertainment.com/books/hate-me-but-let-me-stay-manager-and-otoha/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[Destroy All Humans. They Can't Be Regenerated. A Magic: The Gathering Manga V9](https://www.viz.com/manga-books/manga/destroy-all-humankind-they-can-t-be-regenerated-a-magic-the-gathering-manga-volume-9-0/product/9027/paperback "VIZ Media")|9|VIZ Media|🖥️📖|
+|Apr 13|[Splatoon 3: Splatlands](https://www.viz.com/manga-books/manga/splatoon-3-splatlands-volume-8-0/product/9273/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
+|Apr 13|[The Mortifying Ordeal of Being Seen](https://www.viz.com/manga-books/manga/mortifying-ordeal-of-being-seen-volume-5-0/product/9271/paperback "VIZ Media")|5|VIZ Media|🖥️📖|
 |Apr 13|[Under the Oak Tree](https://www.penguinrandomhouse.com/books/826744/under-the-oak-tree-volume-4-the-comic-by-original-story-by-suji-kim-art-by-p-adapted-by-seomal/9798217301829 "Inklore")|4|Inklore|🖥️📖|
+|Apr 13|[Yaiba: Samurai Legend](https://www.viz.com/manga-books/manga/yaiba-volume-8-0/product/9267/paperback "VIZ Media")|8|VIZ Media|🖥️📖|
+|Apr 20|[Choujin X](https://www.viz.com/manga-books/manga/choujin-x-volume-15-0/product/9249/paperback "VIZ Media")|15|VIZ Media|🖥️📖|
+|Apr 20|[#DRCL midnight children](https://www.viz.com/manga-books/manga/drcl-midnight-children-volume-7-0/product/9243/hardcover "VIZ Media")|6.2|VIZ Media|🖥️📖|
+|Apr 20|[Kingdom](https://www.viz.com/manga-books/manga/kingdom-volume-18-0/product/9256/paperback "VIZ Media")|18|VIZ Media|🖥️📖|
+|Apr 20|[Magilumiere Magical Girls Inc.](https://www.viz.com/manga-books/manga/magilumiere-magical-girls-inc-volume-18-0/product/9253/paperback "VIZ Media")|18|VIZ Media|🖥️📖|
+|Apr 20|[Mission: Yozakura Family](https://www.viz.com/manga-books/manga/mission-yozakura-family-volume-28-0/product/9252/paperback "VIZ Media")|28|VIZ Media|🖥️📖|
+|Apr 20|[Moriarty the Patriot](https://www.viz.com/manga-books/manga/moriarty-the-patriot-volume-22-0/product/9258/paperback "VIZ Media")|22|VIZ Media|🖥️📖|
+|Apr 20|[Record of Ragnarok](https://www.viz.com/manga-books/manga/record-of-ragnarok-volume-22-0/product/9265/paperback "VIZ Media")|22|VIZ Media|🖥️📖|
+|Apr 20|[Sakamoto Days](https://www.viz.com/manga-books/manga/sakamoto-days-volume-26-0/product/9266/paperback "VIZ Media")|26|VIZ Media|🖥️📖|
+|Apr 20|[Sins](https://www.viz.com/manga-books/manga/sins/product/9239/paperback "VIZ Media")|1|VIZ Media|🖥️📖|
+|Apr 20|[Snowball Earth](https://www.viz.com/manga-books/manga/snowball-earth-volume-11-0/product/9274/paperback "VIZ Media")|11|VIZ Media|🖥️📖|
 |Apr 20|[Solo Leveling](https://yenpress.com/titles/9798400906893-solo-leveling-vol-1-spanish-edition-comic "Ize Press")|1|Ize Press|🖥️📖|
+|Apr 20|[The Apothecary Diaries: Maomao's Notes on the Inner Palace](https://www.viz.com/manga-books/manga/apothecary-diaries-maomao-s-notes-on-the-inner-palace-volume-4-0/product/9269/paperback "VIZ Media")|4|VIZ Media|🖥️📖|
 |Apr 20|[The Villainess Is a Marionette](https://yenpress.com/titles/9798400907920-the-villainess-is-a-marionette-vol-4 "Ize Press")|4|Ize Press|🖥️📖|
 |Apr 20|[Tomb Raider King](https://yenpress.com/titles/9798400906688-tomb-raider-king-vol-18 "Ize Press")|18|Ize Press|🖥️📖|
 |Apr 20|[Welcome to Demon School! Iruma-kun](https://www.penguinrandomhouse.com/books/840412/welcome-to-demon-school-iruma-kun-25-by-osamu-nishi/9781647296667 "Kodansha")|25|Kodansha|🖥️📖|
@@ -442,6 +472,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Apr 27|[Almark](https://yenpress.com/titles/9798855428315-almark-vol-4-manga "Yen Press")|4|Yen Press|🖥️📖|
 |Apr 27|[April Showers Bring May Flowers](https://yenpress.com/titles/9798855412185-april-showers-bring-may-flowers-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
 |Apr 27|[Beatrice](https://yenpress.com/titles/9798855439823-beatrice-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
+|Apr 27|[Boy's Abyss](https://www.viz.com/manga-books/manga/boy-s-abyss-volume-17-0/product/9244/paperback "VIZ Media")|17|VIZ Media|🖥️📖|
 |Apr 27|[Champignon Witch](https://yenpress.com/titles/9798855429497-champignon-witch-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[Contract Sisters](https://yenpress.com/titles/9798855433807-contract-sisters-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Apr 27|[Cross-Dressing Villainess Cecilia Sylvie](https://yenpress.com/titles/9798855438352-cross-dressing-villainess-cecilia-sylvie-vol-8-manga "Yen Press")|8|Yen Press|🖥️📖|
@@ -461,6 +492,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Apr 27|[Is the Hot-Voiced Streamer Into Me?!](https://yenpress.com/titles/9798855429633-is-the-hot-voiced-streamer-into-me-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[Is the Order a Rabbit?](https://yenpress.com/titles/9798855405965-is-the-order-a-rabbit-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Apr 27|[Izumi and the Dragon Encyclopedia](https://yenpress.com/titles/9798855436440-izumi-and-the-dragon-encyclopedia-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Apr 27|[JoJo's Bizarre Adventure: Over Heaven](https://www.viz.com/manga-books/novel/jojo-s-bizarre-adventure-over-heaven/product/9254/hardcover "VIZ Media")|1|VIZ Media|🖥️📖|
 |Apr 27|[Li'l Miss Vampire Can't Suck Right](https://yenpress.com/titles/9798855409727-li-l-miss-vampire-can-t-suck-right-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Apr 27|[Love from the Tip of the Tongue](https://yenpress.com/titles/9798855424812-love-from-the-tip-of-the-tongue-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Apr 27|[Lycoris Recoil Official Comic Anthology: Repeat](https://yenpress.com/titles/9798855414882-lycoris-recoil-official-comic-anthology-repeat-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
@@ -468,7 +500,9 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Apr 27|[My Childhood Friend Meows Under the Skirt](https://yenpress.com/titles/9798855439786-my-childhood-friend-meows-under-the-skirt-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[My Yandere Girlfriend Hiding in the Dungeon Kills Me Over and Over Again](https://yenpress.com/titles/9798855440669-my-yandere-girlfriend-hiding-in-the-dungeon-kills-me-over-and-over-again-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[Please Look After the Dragon](https://yenpress.com/titles/9798855423808-please-look-after-the-dragon-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
+|Apr 27|[Real](https://www.viz.com/manga-books/manga/real-volume-17-0/product/9263/paperback "VIZ Media")|17|VIZ Media|🖥️📖|
 |Apr 27|[Sister and Giant: A Young Lady Is Reborn in Another World](https://yenpress.com/titles/9798855439250-sister-and-giant-a-young-lady-is-reborn-in-another-world-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
+|Apr 27|[Slam Dunk Deluxe Edition](https://www.viz.com/manga-books/manga/slam-dunk-deluxe-edition-volume-1-0/product/9240/hardcover "VIZ Media")|1|VIZ Media|🖥️📖|
 |Apr 27|[So What's Wrong with Getting Reborn as a Goblin?](https://yenpress.com/titles/9798855422337-so-what-s-wrong-with-getting-reborn-as-a-goblin-vol-11 "Yen Press")|11|Yen Press|🖥️📖|
 |Apr 27|[Summer Boy Blues](https://yenpress.com/titles/9798855438956-summer-boy-blues "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 27|[Sword Art Online Re:Aincrad](https://yenpress.com/titles/9798855438390-sword-art-online-revol-5-manga "Yen Press")|5|Yen Press|🖥️📖|
