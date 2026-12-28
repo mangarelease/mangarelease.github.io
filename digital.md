@@ -607,6 +607,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Jun 22|[Maiden of the Needle](https://yenpress.com/titles/9798855452556-maiden-of-the-needle-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Jun 22|[Meiji-Era Master-and-Servant Tungsten](https://yenpress.com/titles/9798855436501-meiji-era-master-and-servant-tungsten-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Jun 22|[Minato's Laundromat](https://yenpress.com/titles/9798855453188-minato-s-laundromat-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
+|Jun 22|[Mr. Mallow Blue](https://yenpress.com/titles/9798855425598-mr-mallow-blue-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[My Super-Cute Black Mage!](https://yenpress.com/titles/9798855418019-my-super-cute-black-mage-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
 |Jun 22|[Neighborhood Craftsmen: Stories from Kanda's Gokura-chou](https://yenpress.com/titles/9798855452679-neighborhood-craftsmen-stories-from-kanda-s-gokura-chou-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Jun 22|[No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!](https://yenpress.com/titles/9798855448320-no-matter-how-i-look-at-it-it-s-you-guys-fault-i-m-not-popular-vol-28 "Yen Press")|28|Yen Press|🖥️📖|
@@ -658,6 +659,8 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |:---:|---|:---:|---|:---:|
 |Sep 07|[Aria: The Masterpiece](https://www.penguinrandomhouse.com/books/852472/aria-the-masterpiece-volume-8-by-kozue-amano/9781427891464 "TOKYOPOP")|8|TOKYOPOP|🖥️📖|
 |Sep 14|[King's Maker: Triple Crown](https://www.penguinrandomhouse.com/books/768973/kings-maker-triple-crown-volume-2-by-haga-kang-jiyoung/9780593972441 "Inklore")|2|Inklore|🖥️📖|
+|Sep 28|[Under the Oak Tree](https://www.penguinrandomhouse.com/books/826745/under-the-oak-tree-volume-5-the-comic-by-original-story-by-suji-kim-art-by-p-adapted-by-seomal/9798217301843 "Inklore")|5|Inklore|🖥️📖|
+|Sep 28|[Wicked Spot](https://www.penguinrandomhouse.com/books/866593/wicked-spot-2-by-sal-jiang/9781647297671 "Kodansha")|2|Kodansha|🖥️📖|
 
 ### October
 
