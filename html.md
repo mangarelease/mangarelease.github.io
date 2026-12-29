@@ -235,8 +235,8 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Dec 22|[Yonoi Tsukihiko's Happy Hell](https://sevenseasentertainment.com/books/yonoi-tsukihikos-happy-hell-vol-7/ "Seven Seas Entertainment")|7|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 22|[Young Ladies Don't Play Fighting Games](https://sevenseasentertainment.com/books/young-ladies-dont-play-fighting-games-vol-10/ "Seven Seas Entertainment")|10|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 22|[Zom 100: Bucket List of the Dead](https://www.viz.com/manga-books/manga/zom-100-bucket-list-of-the-dead-vol-1-volume-21-0/product/9129/paperback "VIZ Media")|21|VIZ Media|🖥️📖|
-|Dec 29|[A Couple Drifting in the Wind](https://sevenseasentertainment.com/books/a-couple-drifting-in-the-wind-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
-|Dec 29|[A Quirky Girl Is Inviting Me to Bed](https://sevenseasentertainment.com/books/a-quirky-girl-is-inviting-me-to-bed-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Dec 29|[A Couple Drifting in the Wind](https://sevenseasentertainment.com/books/a-couple-drifting-in-the-wind-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
+|Dec 29|[A Quirky Girl Is Inviting Me to Bed](https://sevenseasentertainment.com/books/a-quirky-girl-is-inviting-me-to-bed-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 29|[A Suitable Fetish](https://sevenseasentertainment.com/books/a-suitable-fetish-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 29|[Blue Lock Omnibus](https://www.penguinrandomhouse.com/books/817262/blue-lock-omnibus-6-vol-16-18-by-story-by-muneyuki-kaneshiro-art-by-yusuke-nomura/9798888778265 "Kodansha")|6|Kodansha|<span class="hidden">🖥️</span>📖|
 |Dec 29|[Dance in the Vampire Bund: Age of Scarlet Order](https://sevenseasentertainment.com/books/dance-in-the-vampire-bund-age-of-scarlet-order-vol-19/ "Seven Seas Entertainment")|19|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
@@ -244,7 +244,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Dec 29|[In Such a Small World: The Complete Omnibus](https://yenpress.com/titles/9798855444520-in-such-a-small-world-the-complete-omnibus "Yen Press")|1|Yen Press|🖥️📖|
 |Dec 29|[Into the Deepest, Most Unknowable Dungeon](https://sevenseasentertainment.com/books/into-the-deepest-most-unknowable-dungeon-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 29|[Kirio Fan Club](https://www.penguinrandomhouse.com/books/834159/kirio-fan-club-5-by-chikyu-no-osakana-ponchan/9781647295325 "Kodansha")|5|Kodansha|🖥️📖|
-|Dec 29|[Love Tattoo](https://sevenseasentertainment.com/books/love-tattoo/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Dec 29|[Love Tattoo](https://sevenseasentertainment.com/books/love-tattoo/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 29|[Loving Moon Dog](https://sevenseasentertainment.com/books/loving-moon-dog-vol-7/ "Seven Seas Entertainment")|7|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 29|[No God in Eden](https://sevenseasentertainment.com/books/no-god-in-eden-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
 |Dec 29|[Pandora in the Crimson Shell: Ghost Urn](https://sevenseasentertainment.com/books/pandora-in-the-crimson-shell-ghost-urn-vol-23/ "Seven Seas Entertainment")|23|Seven Seas Entertainment|<span class="hidden">🖥️</span>📖|
@@ -1216,6 +1216,7 @@ description: "Full release calendar for licensed English manga, manhwa, manhua &
 |Jun 22|[The Holy Grail of Eris](https://yenpress.com/titles/9798855440249-the-holy-grail-of-eris-vol-13-manga "Yen Press")|13|Yen Press|🖥️📖|
 |Jun 22|[The View at 133 Centimeters](https://yenpress.com/titles/9798855438796-the-view-at-133-centimeters-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat](https://yenpress.com/titles/9798855451146-the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
+|Jun 22|[This Love Has No Future](https://yenpress.com/titles/9798855442243-this-love-has-no-future-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[Tougen Anki: Legend of the Cursed Blood](https://yenpress.com/titles/9798855400038-tougen-anki-legend-of-the-cursed-blood-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Jun 22|[Tsuyoshi: The One Who No One Can Win Against) (3-in-1 Edition)](https://www.penguinrandomhouse.com/books/864651/tsuyoshi-the-one-who-no-one-can-win-against-3-in-1-edition-vol1-by-written-by-kyosuke-maruyama/9781806188635 "Titan Comics")|1|Titan Comics|<span class="hidden">🖥️</span>📖|
 |Jun 29|[Blue Lock Omnibus](https://www.penguinrandomhouse.com/books/817259/blue-lock-omnibus-9-vol-25-27-by-story-by-muneyuki-kaneshiro-art-by-yusuke-nomura/9798888778296 "Kodansha")|9|Kodansha|<span class="hidden">🖥️</span>📖|

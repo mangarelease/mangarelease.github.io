@@ -106,11 +106,8 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Dec 22|[Divine Incursions](https://yenpress.com/titles/9798855427837-divine-incursions-vol-3-manga "Yen Press")|3|Yen Press|🖥️📖|
 |Dec 22|[Trillion Game](https://www.viz.com/manga-books/manga/trillion-game-volume-11-0/product/9128/paperback "VIZ Media")|11|VIZ Media|🖥️📖|
 |Dec 22|[Zom 100: Bucket List of the Dead](https://www.viz.com/manga-books/manga/zom-100-bucket-list-of-the-dead-vol-1-volume-21-0/product/9129/paperback "VIZ Media")|21|VIZ Media|🖥️📖|
-|Dec 29|[A Couple Drifting in the Wind](https://sevenseasentertainment.com/books/a-couple-drifting-in-the-wind-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
-|Dec 29|[A Quirky Girl Is Inviting Me to Bed](https://sevenseasentertainment.com/books/a-quirky-girl-is-inviting-me-to-bed-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Dec 29|[In Such a Small World: The Complete Omnibus](https://yenpress.com/titles/9798855444520-in-such-a-small-world-the-complete-omnibus "Yen Press")|1|Yen Press|🖥️📖|
 |Dec 29|[Kirio Fan Club](https://www.penguinrandomhouse.com/books/834159/kirio-fan-club-5-by-chikyu-no-osakana-ponchan/9781647295325 "Kodansha")|5|Kodansha|🖥️📖|
-|Dec 29|[Love Tattoo](https://sevenseasentertainment.com/books/love-tattoo/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 |Dec 29|[Wonder Boy](https://yenpress.com/titles/9798855422399-wonder-boy-vol-3 "Yen Press")|3|Yen Press|🖥️📖|
 
 
@@ -627,6 +624,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Jun 22|[The Holy Grail of Eris](https://yenpress.com/titles/9798855440249-the-holy-grail-of-eris-vol-13-manga "Yen Press")|13|Yen Press|🖥️📖|
 |Jun 22|[The View at 133 Centimeters](https://yenpress.com/titles/9798855438796-the-view-at-133-centimeters-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat](https://yenpress.com/titles/9798855451146-the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
+|Jun 22|[This Love Has No Future](https://yenpress.com/titles/9798855442243-this-love-has-no-future-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[Tougen Anki: Legend of the Cursed Blood](https://yenpress.com/titles/9798855400038-tougen-anki-legend-of-the-cursed-blood-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Jun 29|[Disney Manga: Stitch!](https://www.penguinrandomhouse.com/books/837130/disney-manga-stitch-volume-2-full-color-edition-by-yumi-tsukurino/9781427889744 "TOKYOPOP")|2.2|TOKYOPOP|🖥️📖|
 
