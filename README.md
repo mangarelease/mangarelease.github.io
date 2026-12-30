@@ -1173,6 +1173,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Jun 22|[Gals Can't Be Kind to Otaku?!](https://yenpress.com/titles/9798855422931-gals-can-t-be-kind-to-otaku-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |Jun 22|[Gazing at the Star Next Door](https://www.penguinrandomhouse.com/books/863125/gazing-at-the-star-next-door-10-by-ammitsu/9798900743400 "Kodansha")|10|Kodansha|📖|
 |Jun 22|[hololive: Advent VS Justice: The Comic](https://www.penguinrandomhouse.com/books/843440/hololive-advent-vs-justice-the-comic-volume-1-by-hololive/9781427891112 "TOKYOPOP")|1|TOKYOPOP|📖|
+|Jun 22|[Hot Nights at the Hot Springs, Secret Trip No. 241](https://yenpress.com/titles/9798855442168-hot-nights-at-the-hot-springs-secret-trip-no-241-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[How to Keep a Human](https://yenpress.com/titles/9798855425413-how-to-keep-a-human-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Jun 22|[In Another World, My Sister Stole My Name](https://yenpress.com/titles/9798855453164-in-another-world-my-sister-stole-my-name-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
 |Jun 22|[Is It Wrong to Try to Pick Up Girls in a Dungeon? II](https://yenpress.com/titles/9798855453324-is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-ii-vol-7-manga "Yen Press")|7|Yen Press|🖥️📖|

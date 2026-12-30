@@ -593,6 +593,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Jun 22|[Dara-san of Reiwa](https://yenpress.com/titles/9798855425208-dara-san-of-reiwa-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
 |Jun 22|[Days with My Stepsister](https://yenpress.com/titles/9798855455083-days-with-my-stepsister-vol-6-manga "Yen Press")|6|Yen Press|🖥️📖|
 |Jun 22|[Gals Can't Be Kind to Otaku?!](https://yenpress.com/titles/9798855422931-gals-can-t-be-kind-to-otaku-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
+|Jun 22|[Hot Nights at the Hot Springs, Secret Trip No. 241](https://yenpress.com/titles/9798855442168-hot-nights-at-the-hot-springs-secret-trip-no-241-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[How to Keep a Human](https://yenpress.com/titles/9798855425413-how-to-keep-a-human-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Jun 22|[In Another World, My Sister Stole My Name](https://yenpress.com/titles/9798855453164-in-another-world-my-sister-stole-my-name-vol-5 "Yen Press")|5|Yen Press|🖥️📖|
 |Jun 22|[Is It Wrong to Try to Pick Up Girls in a Dungeon? II](https://yenpress.com/titles/9798855453324-is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-ii-vol-7-manga "Yen Press")|7|Yen Press|🖥️📖|
