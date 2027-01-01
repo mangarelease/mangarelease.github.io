@@ -1209,6 +1209,7 @@ Automated release calendar for licensed English manga, manhwa, manhua & webtoons
 |Jun 22|[The Frontier Lord Begins with Zero Subjects: Tales of Blue Dias and the Onikin Alna](https://yenpress.com/titles/9781718397453-the-frontier-lord-begins-with-zero-subjects-tales-of-blue-dias-and-the-onikin-alna-volume-6-manga "J-Novel Club")|6|J-Novel Club|📖|
 |Jun 22|[The Heir to Amagiri Exorcisms](https://yenpress.com/titles/9798855440904-the-heir-to-amagiri-exorcisms-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The Holy Grail of Eris](https://yenpress.com/titles/9798855440249-the-holy-grail-of-eris-vol-13-manga "Yen Press")|13|Yen Press|🖥️📖|
+|Jun 22|[The Level 999 Villager](https://yenpress.com/titles/9798855444674-the-level-999-villager-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The View at 133 Centimeters](https://yenpress.com/titles/9798855438796-the-view-at-133-centimeters-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat](https://yenpress.com/titles/9798855451146-the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
 |Jun 22|[This Love Has No Future](https://yenpress.com/titles/9798855442243-this-love-has-no-future-vol-1 "Yen Press")|1|Yen Press|🖥️📖|

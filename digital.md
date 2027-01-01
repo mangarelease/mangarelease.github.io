@@ -623,6 +623,7 @@ description: "Digital and ebook releases for licensed English manga, manhwa, man
 |Jun 22|[The Fiancee Chosen by the Ring](https://yenpress.com/titles/9798855453201-the-fiancee-chosen-by-the-ring-vol-8 "Yen Press")|8|Yen Press|🖥️📖|
 |Jun 22|[The Heir to Amagiri Exorcisms](https://yenpress.com/titles/9798855440904-the-heir-to-amagiri-exorcisms-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The Holy Grail of Eris](https://yenpress.com/titles/9798855440249-the-holy-grail-of-eris-vol-13-manga "Yen Press")|13|Yen Press|🖥️📖|
+|Jun 22|[The Level 999 Villager](https://yenpress.com/titles/9798855444674-the-level-999-villager-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The View at 133 Centimeters](https://yenpress.com/titles/9798855438796-the-view-at-133-centimeters-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 22|[The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat](https://yenpress.com/titles/9798855451146-the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-vol-9-manga "Yen Press")|9|Yen Press|🖥️📖|
 |Jun 22|[This Love Has No Future](https://yenpress.com/titles/9798855442243-this-love-has-no-future-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
